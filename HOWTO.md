@@ -1,0 +1,1 @@
+HOWTO: Generate time intervals. 
