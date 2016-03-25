@@ -7,3 +7,4 @@ AVRDUDE is software for programming Atmel AVR Microcontrollers.
 Arduino, WinAvr and other software are executing AVRDUDE for programming MCU.  
 Simplest programmer is [Arduino Parallel Port Programmer](https://www.arduino.cc/en/Hacking/ParallelProgrammer).  
 ![](https://www.arduino.cc/en/uploads/Hacking/programmer_schematic.jpg)  
+
