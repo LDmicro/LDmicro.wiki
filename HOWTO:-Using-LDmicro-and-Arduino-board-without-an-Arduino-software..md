@@ -11,3 +11,4 @@ Now in LDmicro, after you compile your ladder diagram and hex file was successfu
 menu -> Compile -> Compile F5  
 , then you can programming MCU via  
 menu -> Compile -> Call flash.bat F6.  
+![image](https://cloud.githubusercontent.com/assets/13471441/14045104/07f76f32-f28f-11e5-8daa-fd09689a2e48.png)
