@@ -15,6 +15,10 @@ and provide I/O pin mapping for ARDUINO.
 
 Open c_demo.ino in Arduino software, Verify/Compile and Upload to the Board.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/14047767/83084f84-f2b2-11e5-963f-2b029bd37c2e.png)  
+Look at HyperTerminal,  
+press keyboard for change EEPROM 'saved' variable,  
+change analod ADC input  and  PWM output.  
+![image](https://cloud.githubusercontent.com/assets/13471441/14048743/0a7f33c0-f2a8-11e5-8672-523a4b51191d.png)  
   
 I do not guarantee the absence of errors, but I tried.  
 Send you own ld file to LDmicro.GitHub@gmail.com and receive 4 generated files.  
