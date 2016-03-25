@@ -1,3 +1,6 @@
 Welcome to the LDmicro wiki!
 
-[HOWTO](https://github.com/LDmicro/LDmicro/wiki/HOWTO)
+[LDmicro Ladder Logic for PIC and AVR Home Page](http://cq.cx/ladder.pl)  
+[LDmicro Forum](http://cq.cx/ladder-forum.pl)  
+
+[HOWTO](https://github.com/LDmicro/LDmicro/wiki/HOWTO)  
