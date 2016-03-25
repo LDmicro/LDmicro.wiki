@@ -1,1 +1,9 @@
-Avrdude
+If you work with AVR, then you probably know about  
+[AVR Downloader/UploaDEr](http://savannah.nongnu.org/projects/avrdude)  
+[AVRDUDE - AVR Downloader/UploaDEr](http://www.nongnu.org/avrdude)   
+and  
+[AVRDUDESS – A GUI for AVRDUDE](http://blog.zakkemble.co.uk/avrdudess-a-gui-for-avrdude/).  
+AVRDUDE is software for programming Atmel AVR Microcontrollers.  
+Arduino, WinAvr and other software are executing AVRDUDE for programming MCU.  
+Simplest programmer is [Arduino Parallel Port Programmer](https://www.arduino.cc/en/Hacking/ParallelProgrammer).  
+![](https://www.arduino.cc/en/uploads/Hacking/programmer_schematic.jpg)  
