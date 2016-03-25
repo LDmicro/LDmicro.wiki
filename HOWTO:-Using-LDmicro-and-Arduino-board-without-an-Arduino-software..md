@@ -7,4 +7,7 @@ AVRDUDE is software for programming Atmel AVR Microcontrollers.
 Arduino, WinAvr and other software are executing AVRDUDE for programming MCU.  
 Simplest programmer is [Arduino Parallel Port Programmer](https://www.arduino.cc/en/Hacking/ParallelProgrammer).  
 ![](https://www.arduino.cc/en/uploads/Hacking/programmer_schematic.jpg)  
-
+Now in LDmicro, after you compile your ladder diagram and hex file was successfully created  
+menu -> Compile -> Compile F5  
+, then you can programming MCU via  
+menu -> Compile -> Call flash.bat F6.  
