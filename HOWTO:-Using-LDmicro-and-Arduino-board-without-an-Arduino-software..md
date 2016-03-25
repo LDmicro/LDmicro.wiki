@@ -5,10 +5,12 @@ and
 [AVRDUDESS – A GUI for AVRDUDE](http://blog.zakkemble.co.uk/avrdudess-a-gui-for-avrdude/).  
 AVRDUDE is software for programming Atmel AVR Microcontrollers.  
 Arduino, WinAvr and other software are executing AVRDUDE for programming MCU.  
-Simplest programmer is [Arduino Parallel Port Programmer](https://www.arduino.cc/en/Hacking/ParallelProgrammer).  
+For example, simplest hardware is [Arduino Parallel Port Programmer](https://www.arduino.cc/en/Hacking/ParallelProgrammer).  
 ![](https://www.arduino.cc/en/uploads/Hacking/programmer_schematic.jpg)  
 Now in LDmicro, after you compile your ladder diagram and hex file was successfully created  
 menu -> Compile -> Compile F5  
 , then you can programming MCU via  
 menu -> Compile -> Call flash.bat F6.  
-![image](https://cloud.githubusercontent.com/assets/13471441/14045104/07f76f32-f28f-11e5-8daa-fd09689a2e48.png)
+![image](https://cloud.githubusercontent.com/assets/13471441/14045162/5ecc89f8-f2a0-11e5-8828-35360aa6dac8.png)  
+![image](https://cloud.githubusercontent.com/assets/13471441/14045104/07f76f32-f28f-11e5-8daa-fd09689a2e48.png)  
+The flash.bat added to LDmicro project Reliase 3.2.0 and must be located in same directory where LDmicro.exe located.
