@@ -1,4 +1,4 @@
-[HOW TO: LDmicro generate time intervals and output signals frequencies](https://github.com/LDmicro/LDmicro/wiki/HOWTO:-LDmicro-generate-time-intervals-and-output-signals-frequencies)
+[HOW TO: LDmicro generate time intervals and output signals frequencies](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-LDmicro-generate-time-intervals-and-output-signals-frequencies)
 
 [HOW TO: Using LDmicro and Arduino board without an Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Using-LDmicro-and-Arduino-board-without-an-Arduino-software)
 
