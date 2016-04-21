@@ -20,7 +20,7 @@ Memo: At the time of this writing, PWM sets only once after reset.
 ![image](https://cloud.githubusercontent.com/assets/13471441/14048743/0a7f33c0-f2a8-11e5-8672-523a4b51191d.png) 
 Inputs, outputs, ADC, PWM, EEPROM, UART are working. 
 
-[asm_demo.zip](https://drive.google.com/file/d/0BxPM0nxFWWU-UnBQZ2swcVhDX0E/view) 
+[asm_demo.zip](https://github.com/LDmicro/LDmicro/files/229615/asm_demo.zip) 
 
 Tested at ATmega8.  
 Tested at ATmega328p on the Arduino Nano.  
