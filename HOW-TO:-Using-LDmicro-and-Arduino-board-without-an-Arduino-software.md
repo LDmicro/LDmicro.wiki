@@ -11,7 +11,7 @@ Now in LDmicro, after you compile your ladder diagram and hex file was successfu
 menu -> Compile -> Compile F5  
 , then you can programming MCU via  
 menu -> Compile -> Call flash.bat F6.  
-![image](https://cloud.githubusercontent.com/assets/13471441/14045162/5ecc89f8-f2a0-11e5-8828-35360aa6dac8.png)  
+![image](https://cloud.githubusercontent.com/assets/13471441/15088693/adf79a54-13f7-11e6-8ce0-788fe2e07703.png)  
 AVRDUDE upload hex file directly into the MCU via an [ISP](https://www.google.com.ua/search?q=isp+connector) connector  
 ![image](https://cloud.githubusercontent.com/assets/13471441/14046204/b294f876-f297-11e5-983a-2658bcb6daea.png)  
 without the bootloader.  
