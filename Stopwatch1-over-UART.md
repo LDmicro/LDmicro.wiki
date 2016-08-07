@@ -23,4 +23,8 @@ Flash the MCU chip and connect to the PC COM port. Press Start button.
 
 [SWATCH1.ZIP](https://github.com/LDmicro/LDmicro/files/405660/SWATCH1.ZIP) has files ver01 and ver02 LD format.
 
-Jpg's show difference betwin ver01 and ver02 LD format.
+Jpeg's pictures shows difference between ver01 and ver02 of LD format.  
+
+Tested at Atmega328, Atmega8.
+
+Any questions to Ihor Nehrutsa, LDmicro.GitHub@gmail.com. 
