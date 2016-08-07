@@ -1,3 +1,15 @@
+Simple sample of stopwatch.
+
+Many MCU devices have a hardware UART/USART. You can connect UART to COM port of your PC and operate with your MCU via HyperTerminal(Putty etc).
+Stopwatch has two buttons on board:
+1) Start/Stop/Continue
+2) Stop/Zero
+Output is via HyperTerminal.
+
+You can send commands thru the HyperTerminal-UART into MCU.
+Character '1' is equivalent to XStart/Stop/Continue button.
+Symbol '0' is equivalent to Stop/Zero button.
+
 ![image](https://cloud.githubusercontent.com/assets/13471441/17451858/9d66f58c-5b72-11e6-9967-398cdd70d85a.png)
 
 ![image](https://cloud.githubusercontent.com/assets/13471441/17451880/d2700106-5b72-11e6-8312-fcc4c0b1cc19.png)
