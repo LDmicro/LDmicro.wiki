@@ -21,9 +21,9 @@ Flash the MCU chip and connect to the PC COM port. Press Start button.
 
 ![image](https://cloud.githubusercontent.com/assets/13471441/17451895/f0a38616-5b72-11e6-9ee6-ba031ff05fe6.png)
 
-[SWATCH1.ZIP](https://github.com/LDmicro/LDmicro/files/405660/SWATCH1.ZIP) has files ver01 and ver02 LD format.
-
+[SWATCH1.ZIP](https://github.com/LDmicro/LDmicro/files/411788/SWATCH1.ZIP) has files ver01 and ver02 LD format.  
 Jpeg's pictures shows difference between ver01 and ver02 of LD format.  
+SWATCH1\PROTEUS directory in zip file contain Proteus_v7.1 project with PIC16F877A.  
 
 Tested at Atmega328, Atmega8.
 
