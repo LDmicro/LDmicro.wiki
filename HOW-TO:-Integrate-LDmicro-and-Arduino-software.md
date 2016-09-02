@@ -3,6 +3,7 @@ EEPROM, UART, ADC, PWM are supported too.
 For example, open [c_demo.ld](https://raw.githubusercontent.com/LDmicro/LDmicro/master/ldmicro/sample/c_demo.ld) in LDmicro,  
 simulate with ADC slider and UART terminal input.  
 To activate the ADC slider double-click on the ADC READ element in Simulation Mode after Start Real-Time Simulation.  
+Use left mouse button or keys Up/Down, PgUp/PgDn to move the slider.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/14230793/c98d03fe-f966-11e5-86d8-729b7aecfcfa.png)  
 Then select menu -> Compile -> Compile C for ARDUINO.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/14046875/d121013a-f2ac-11e5-8b65-317fd1139ebd.png)  
