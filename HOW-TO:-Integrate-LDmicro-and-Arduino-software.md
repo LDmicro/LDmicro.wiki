@@ -1,10 +1,10 @@
 Now LDmicro can generate fully functional Arduino C code.  
 EEPROM, UART, ADC, PWM are supported too.  
-For example,  
-open [c_demo.ld](https://raw.githubusercontent.com/LDmicro/LDmicro/master/ldmicro/sample/c_demo.ld) in LDmicro,  
-simulate with ADC slider and UART terminal input 
+For example, open [c_demo.ld](https://raw.githubusercontent.com/LDmicro/LDmicro/master/ldmicro/sample/c_demo.ld) in LDmicro,  
+simulate with ADC slider and UART terminal input.  
+To activate the ADC slider double-click on the ADC READ element in Simulation Mode after Start Real-Time Simulation.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/14230793/c98d03fe-f966-11e5-86d8-729b7aecfcfa.png)  
-then select menu -> Compile -> Compile C for ARDUINO.  
+Then select menu -> Compile -> Compile C for ARDUINO.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/14046875/d121013a-f2ac-11e5-8b65-317fd1139ebd.png)  
 LDmicro generate 4 files for Arduino:  
 * c_demo.ino_ - This is the template for main c_demo.ino. You can rename it to c_demo.ino and used in future.  
