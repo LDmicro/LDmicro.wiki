@@ -4,4 +4,6 @@
 
 [HOW TO: Integrate LDmicro and Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-Arduino-software)
 
-[HOW TO: Integrate LDmicro and AVR Studio or PIC MPLAB software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-AVR-Studio-or-PIC-MPLAB-software)
+[HOW TO: Integrate LDmicro and AVR Studio or PIC MPLAB software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-AVR-Studio-or-PIC-MPLAB-software)  
+
+[HOW TO: Soft start and smooth stop of LED with software PWM](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Soft-start-and-smooth-stop-of-LED-with-software-PWM)
