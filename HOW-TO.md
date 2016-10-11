@@ -7,3 +7,7 @@
 [HOW TO: Integrate LDmicro and AVR Studio or PIC MPLAB software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-AVR-Studio-or-PIC-MPLAB-software)  
 
 [HOW TO: Soft start and smooth stop of LED with software PWM](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Soft-start-and-smooth-stop-of-LED-with-software-PWM)
+
+[Stopwatch1 over UART](https://github.com/LDmicro/LDmicro/wiki/Stopwatch1-over-UART)  
+  
+[Stopwatch2 with 7 segments LED displays](https://github.com/LDmicro/LDmicro/wiki/Stopwatch2-with-7-segments-LED-displays)  
