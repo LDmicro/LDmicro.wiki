@@ -11,3 +11,5 @@
 [Stopwatch1 over UART](https://github.com/LDmicro/LDmicro/wiki/Stopwatch1-over-UART)  
   
 [Stopwatch2 with 7 segments LED displays](https://github.com/LDmicro/LDmicro/wiki/Stopwatch2-with-7-segments-LED-displays)  
+
+[HOW TO: Bluetooth1](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Bluetooth1)
