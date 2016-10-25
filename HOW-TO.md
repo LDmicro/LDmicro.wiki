@@ -8,6 +8,7 @@
 
 [HOW TO: Soft start and smooth stop of LED with software PWM](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Soft-start-and-smooth-stop-of-LED-with-software-PWM)  
 [HOW TO: Soft start and smooth stop of LED with hardware PWM](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Soft-start-and-smooth-stop-of-LED-with-hardware-PWM)  
+[HOW TO: Two three phase sine wave based on the hardware PWM](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Two-three-phase-sine-wave-based-on-the-hardware-PWM)  
 
 [Stopwatch1 over UART](https://github.com/LDmicro/LDmicro/wiki/Stopwatch1-over-UART)  
 [Stopwatch2 with 7 segments LED displays](https://github.com/LDmicro/LDmicro/wiki/Stopwatch2-with-7-segments-LED-displays)  
