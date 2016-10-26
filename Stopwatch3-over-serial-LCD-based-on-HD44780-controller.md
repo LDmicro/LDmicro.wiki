@@ -19,7 +19,7 @@ Modified HEX for PIC16F628 with MCRL enabled on RA5 pin [LCDSERIAL628-v2_2_MCLRE
 ![image](https://cloud.githubusercontent.com/assets/13471441/19720933/e017fe76-9b78-11e6-8e87-7b085a031166.png)  
 ![swatch3](https://cloud.githubusercontent.com/assets/13471441/19720737/0fb44956-9b78-11e6-8e98-05ba989c3c31.JPG)  
 
-Asm, hex, Proteus7 and others files in zip.  
+LD, asm, hex, Proteus7 model and others files in zip.  
 [SWATCH3.ZIP](https://github.com/LDmicro/LDmicro/files/552898/SWATCH3.ZIP)  
 Any questions to LDmicro.GitHub@gmail.com.  
 
