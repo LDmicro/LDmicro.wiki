@@ -9,7 +9,7 @@ Simulation in Proteus.
 ![fadeupdn1](https://cloud.githubusercontent.com/assets/13471441/19106041/e6073d7e-8aed-11e6-86ea-0d04a31f907a.JPG)  
 ![fadeupdn2](https://cloud.githubusercontent.com/assets/13471441/19106040/e6031cee-8aed-11e6-97f3-b5d260d6b594.JPG)  
 [fadeUpDn1.avi](https://drive.google.com/open?id=0BxPM0nxFWWU-aTRLLVZwajRuWE0)  
-Asm, hex and others files in zip.  
+LD, asm, hex and others files in zip.  
 [FADE1.ZIP](https://github.com/LDmicro/LDmicro/files/510443/FADE1.ZIP)  
 Any questions to LDmicro.GitHub@gmail.com.  
 Note: Not tested in hardware.  
