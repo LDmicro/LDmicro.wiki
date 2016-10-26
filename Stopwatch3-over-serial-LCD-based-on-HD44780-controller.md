@@ -1,3 +1,6 @@
+This article originated as a response to the theme on the LDmicro Forum.
+[LDmicro Forum - which lcd](http://cq.cx/ladder-forum.pl?action=viewthread&parent=3084)
+
 HITACHI HD44780U - Dot Matrix Liquid Crystal Display Controller/Driver
  [HD44780.pdf](https://github.com/LDmicro/LDmicro/files/552564/HD44780.pdf)  
 SAMSUNG KS0066 - 16COM/40SEG Driver & Controller for dot matrix LCD 
@@ -13,8 +16,15 @@ http://www.freewebs.com/x7jay7x/
 Original HEX for PIC16F628 [LCDSERIAL628-v2_2.zip](https://github.com/LDmicro/LDmicro/files/552845/LCDSERIAL628-v2_2.zip)  
 Modified HEX for PIC16F628 with MCRL enabled on RA5 pin [LCDSERIAL628-v2_2_MCLRE.zip](https://github.com/LDmicro/LDmicro/files/552844/LCDSERIAL628-v2_2_MCLRE.zip)  
 
-Tested in hardware on PIC16F877, PIC16F628  
+![image](https://cloud.githubusercontent.com/assets/13471441/19720933/e017fe76-9b78-11e6-8e87-7b085a031166.png)  
+![swatch3](https://cloud.githubusercontent.com/assets/13471441/19720737/0fb44956-9b78-11e6-8e98-05ba989c3c31.JPG)  
+
+Asm, hex, Proteus7 and others files in zip.  
+[SWATCH3.ZIP](https://github.com/LDmicro/LDmicro/files/552898/SWATCH3.ZIP)  
+
+Any questions to LDmicro.GitHub@gmail.com.  
+
+Special thanks to Mr.Alex & Mr.MGP who tested in hardware on PIC16F877, PIC16F628.  
+![20161011_174508](https://cloud.githubusercontent.com/assets/13471441/19721565/7922fc54-9b7b-11e6-86d9-8ddd42bb7fbd.jpg)  
 MGP mgpelec@gmail.com  
 Alex woweadorxd@gmail.com, alexchoen@hotmail.com  
-
-
