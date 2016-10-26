@@ -12,7 +12,8 @@ Angstrem An6866 - 16COM/40SEG LCD
 
 This LCD is designed for LCD using Matrix Orbital Commands.  
 http://www.freewebs.com/x7jay7x/  
-![image](https://cloud.githubusercontent.com/assets/13471441/19718125/9f7a8dcc-9b6c-11e6-8403-8d4c6622b3da.png)
+serial_lcd v2_2  
+![serial_lcd v2_2](https://cloud.githubusercontent.com/assets/13471441/19726321/0123e61a-9b93-11e6-99e3-201e0ff83207.jpg)  
 Original HEX for PIC16F628 [LCDSERIAL628-v2_2.zip](https://github.com/LDmicro/LDmicro/files/552845/LCDSERIAL628-v2_2.zip)  
 Modified HEX for PIC16F628 with MCRL enabled on RA5 pin [LCDSERIAL628-v2_2_MCLRE.zip](https://github.com/LDmicro/LDmicro/files/552844/LCDSERIAL628-v2_2_MCLRE.zip)  
 
@@ -20,7 +21,7 @@ Modified HEX for PIC16F628 with MCRL enabled on RA5 pin [LCDSERIAL628-v2_2_MCLRE
 ![swatch3](https://cloud.githubusercontent.com/assets/13471441/19720737/0fb44956-9b78-11e6-8e98-05ba989c3c31.JPG)  
 
 LD, asm, hex, Proteus7 model and others files in zip.  
-[SWATCH3.ZIP](https://github.com/LDmicro/LDmicro/files/552898/SWATCH3.ZIP)  
+[SWATCH3.ZIP](https://github.com/LDmicro/LDmicro/files/553261/SWATCH3.ZIP)  
 Any questions to LDmicro.GitHub@gmail.com.  
 
 Special thanks to Mr.Alex & Mr.MGP who tested in hardware on PIC16F877, PIC16F628.  
