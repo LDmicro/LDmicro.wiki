@@ -25,5 +25,6 @@ Any questions to LDmicro.GitHub@gmail.com.
 
 Special thanks to Mr.Alex & Mr.MGP who tested in hardware on PIC16F877, PIC16F628.  
 ![20161011_174508](https://cloud.githubusercontent.com/assets/13471441/19721565/7922fc54-9b7b-11e6-86d9-8ddd42bb7fbd.jpg)  
-MGP mgpelec@gmail.com  
 Alex woweadorxd@gmail.com, alexchoen@hotmail.com  
+See video at https://www.youtube.com/watch?v=GC_WkkAQ6Pk&feature=youtu.be  
+MGP mgpelec@gmail.com  
