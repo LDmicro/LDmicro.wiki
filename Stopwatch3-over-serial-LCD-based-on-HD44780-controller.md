@@ -29,3 +29,8 @@ Special thanks to Mr.Alex & Mr.MGP who tested in hardware on PIC16F877, PIC16F62
 Alex woweadorxd@gmail.com, alexchoen@hotmail.com  
 See video at https://www.youtube.com/watch?v=GC_WkkAQ6Pk&feature=youtu.be  
 MGP mgpelec@gmail.com  
+
+This is an example of the program for 4x20LCD.  
+[swatch3-4x20LCD.zip](https://github.com/LDmicro/LDmicro/files/557867/swatch3-4x20LCD.zip)  
+The program can run faster when you send "STOPWATCH" and "LDmicro V4.0.6" once at startup, but this example how to program each line of LCD.  
+See video at https://youtu.be/mur5syFZRNw
