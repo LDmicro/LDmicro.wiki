@@ -4,6 +4,8 @@ You can sponsor its development.
 DONE: means that this functionality is programmed, simulated, tested in hardware and ready for use.  
 You can buy it or wait, when it will available.  
 
+EDIT: means that the functionality is already programmed (ie DONE:), but you can only edit (insert / delete) and save the element in LD file, instructions for this element is not written to HEX. You can send LD to LDmicro.GitHub@gmail.com and get full HEX.
+
 You can sponsor other functionality in LDmicro.  
 
 Contact to LDmicro.GitHub@gmail.com  
