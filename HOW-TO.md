@@ -13,6 +13,7 @@
 [Stopwatch1 over UART](https://github.com/LDmicro/LDmicro/wiki/Stopwatch1-over-UART)  
 [Stopwatch2 with 7 segments LED displays](https://github.com/LDmicro/LDmicro/wiki/Stopwatch2-with-7-segments-LED-displays)  
 [Stopwatch3 over serial LCD based on HD44780 controller](https://github.com/LDmicro/LDmicro/wiki/Stopwatch3-over-serial-LCD-based-on-HD44780-controller)  
-
+[Stopwatch4 over serial 7 segment LED displays](https://github.com/LDmicro/LDmicro/wiki/Stopwatch4-over-serial-7-segment-LED-displays)  
+  
 [HOW TO: Bluetooth1](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Bluetooth1)  
 [HOW TO: RF (315MHz, 418MHz, 433MHz, 915MHz) modules with PIC's and AVR's](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-RF-(315MHz,-418MHz,-433MHz,-915MHz)-modules-with-PIC's-and-AVR's)  
