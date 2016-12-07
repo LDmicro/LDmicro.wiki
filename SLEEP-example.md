@@ -9,4 +9,6 @@ Wake up by external interrupt on INT0(PD2), INT1(PD3) pins.
 Tested in Proteus.  
 Tested Atmega328 at Arduino Nano board.  
 
+According to the Internet  
+![avr sleep current](https://cloud.githubusercontent.com/assets/13471441/20973974/514de056-bca3-11e6-8470-113d4cdc7862.JPG)  
 Any questions to LDmicro.GitHub@gmail.com  
