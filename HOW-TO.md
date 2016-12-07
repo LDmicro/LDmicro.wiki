@@ -19,3 +19,5 @@
   
 [HOW TO: Bluetooth1](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Bluetooth1)  
 [HOW TO: RF (315MHz, 418MHz, 433MHz, 915MHz) modules with PIC's and AVR's](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-RF-(315MHz,-418MHz,-433MHz,-915MHz)-modules-with-PIC's-and-AVR's)  
+
+[SLEEP example](https://github.com/LDmicro/LDmicro/wiki/SLEEP-example)  
