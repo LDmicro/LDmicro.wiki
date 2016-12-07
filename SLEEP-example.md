@@ -1,0 +1,12 @@
+Work time (blinking Y1) is 3.5 s.  
+SLEEP operation is implemented as Power-down Sleep Mode. See MCU datasheet.  
+SLEEP operation don't affect MCU IO pins and others LDmicro operations.  
+Wake up by external interrupt on INT0(PD2), INT1(PD3) pins.  
+![image](https://cloud.githubusercontent.com/assets/13471441/20971716/272a77c4-bc9b-11e6-9ad7-ab9f0000d561.png)  
+
+[SLEEP_328.ZIP](https://github.com/LDmicro/LDmicro/files/636842/SLEEP_328.ZIP)  
+
+Tested in Proteus.  
+Tested Atmega328 at Arduino Nano board.  
+
+Any questions to LDmicro.GitHub@gmail.com  
