@@ -1,17 +1,32 @@
 There are some cases that require attention when using PWM.  
 PIC and AVR notes:  
-1) In this case PWM duty 15% sets every PLC cycle time 3 ms.  
+1.1) In this case PWM duty 15% sets every PLC cycle time 3 ms.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/21074902/8eecea62-bf0d-11e6-9ba4-335f1c343708.png)  
-As you can see in the picture below, sometimes calculation and setting PWM duty overrides the expected PWM output impulse.  
+As you can see in the picture below, **sometimes** calculation and setting PWM duty overrides the expected PWM output impulse.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/21074941/ace7187a-bf0e-11e6-98a8-1d7bbf290424.png)  
-Solution: When the PWM duty is constant you can set it once.  
+Solution: When the PWM duty is constant you can set it only once (OSR used).  
 ![image](https://cloud.githubusercontent.com/assets/13471441/21075030/cc86defc-bf10-11e6-89f6-91e3971a7d84.png)
 
-PIC notes:
-When two CCP modules are in a PWM mode, Timer2 is
-the time-base for both PWM outputs. This means that
-they will have the same PWM frequency and update
-rates, as determined by the Timer2 prescaler and frequency
-of the device.
+PIC notes:  
+2.1) See datasheet for determine the amount of PWM modules of MCU.  
+To have more then one the hardware PWM output, you should use the Timer0 as the PLC cycle source. Then you can use Timer1 and Timer2 in PWM mode and can get two PWM outputs.  
+![image](https://cloud.githubusercontent.com/assets/13471441/21075138/3ece42fa-bf13-11e6-951b-b87d2383f1e9.png)  
 
-AVR notes:
+2.2) Fragment from PIC datasheet:  
+...  
+When two CCP modules are in a PWM mode, Timer2 is the time-base for **both** PWM outputs.  
+This means that they will have the same PWM frequency, as determined by the Timer2 prescaler and frequency of the device.  
+...  
+So PWM frequency must be identical, duty cycle may be different.  
+![image](https://cloud.githubusercontent.com/assets/13471441/21075186/6658ff6c-bf14-11e6-8ed6-bca8c0358673.png)  
+   
+AVR notes:  
+3.1) Fragment from AVR datasheet:  
+...  
+The extreme values for the OCR1x Register represents special cases when generating a PWM waveform output in  
+the fast PWM mode. If the OCR1x is set equal to BOTTOM **(0x0000 == 0%)** the output will be a **narrow spike**  
+for each timer clock cycle.  
+Setting the OCR1x equal to TOP **(100%)** will result in a constant high 
+...  
+
+Any additional, special cases please report to LDmicro.GitHub@gmail.com  
