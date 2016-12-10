@@ -19,14 +19,17 @@ This means that they will have the same PWM frequency, as determined by the Time
 ...  
 So PWM frequency must be identical, duty cycle may be different.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/21075186/6658ff6c-bf14-11e6-8ed6-bca8c0358673.png)  
-   
+
+2.3) PIC duty 0% has no **narrow spike**, see 3.1)   
+
 AVR notes:  
 3.1) Fragment from AVR datasheet:  
 ...  
-The extreme values for the OCR1x Register represents special cases when generating a PWM waveform output in  
-the fast PWM mode. If the OCR1x is set equal to BOTTOM **(0x0000 == 0%)** the output will be a **narrow spike**  
+The extreme values for the OCR1x Register represents special cases when generating  
+a PWM waveform output in the fast PWM mode.  
+If the OCR1x is set equal to BOTTOM **(0x0000 = 0% duty)** the output will be a **narrow spike**  
 for each timer clock cycle.  
-Setting the OCR1x equal to TOP **(100%)** will result in a constant high 
+Setting the OCR1x equal to TOP **( = 100% duty)** will result in a constant high  
 ...  
 
 Any additional, special cases please report to LDmicro.GitHub@gmail.com  
