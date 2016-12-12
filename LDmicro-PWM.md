@@ -31,7 +31,7 @@ The extreme values for the OCR1x Register represents special cases when generati
 a PWM waveform output in the fast PWM mode.  
 If the OCR1x is set equal to BOTTOM **(0x0000 = 0% duty)** the output will be a **narrow spike**  
 for each timer clock cycle.  
-Setting the OCR1x equal to TOP **( = 100% duty)** will result in a constant high  
+Setting the OCR1x equal to TOP **( = 100% duty)** will result in a constant high.  
 ...  
 
 3.2) Real PWM base frequency may be different from the specified in "Set PWM" element.  
