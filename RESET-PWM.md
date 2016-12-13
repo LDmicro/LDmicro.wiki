@@ -9,6 +9,8 @@ RESET PWM and restart PWM 1 kHz 75% duty.
 Switching the frequency can be arbitrary and uneven.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/21145251/3cc6a55c-c156-11e6-8328-986005b118ed.png)  
 
+Tested in Proteus [reset_pwm.zip](https://github.com/LDmicro/LDmicro/files/649300/reset_pwm.zip)  
+
 See also [LDmicro PWM](https://github.com/LDmicro/LDmicro/wiki/LDmicro-PWM)  
 
 Any questions to Ihor Nehrutsa, LDmicro.GitHub@gmail.com.  
