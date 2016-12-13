@@ -14,7 +14,7 @@ Else, to have more then one the hardware PWM output, you should use the Timer0 a
 
 **1.3)** You can use RESET element to disable PWM output and set it to low level.  
 Also you can set another PWM base frequency after RESET PWM.  
-See [RESET PWM]
+See [RESET PWM](https://github.com/LDmicro/LDmicro/wiki/RESET-PWM) 
 
 **PIC notes:**  
 **2.1)** Fragment from PIC datasheet:  
