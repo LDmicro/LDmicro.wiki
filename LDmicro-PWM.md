@@ -19,7 +19,8 @@ See [RESET PWM](https://github.com/LDmicro/LDmicro/wiki/RESET-PWM)
 **PIC notes:**  
 **2.1)** Fragment from PIC datasheet:  
 ...  
-When two CCP modules are in a PWM mode, Timer2 is the time-base for **both** PWM outputs.  
+When two CCP modules are in a PWM mode, Timer2 is the time-base for **both** PWM1(based on Timer1) and  
+PWM2(based on Timer2) outputs.  
 This means that they will have the same PWM frequency, as determined by the Timer2 prescaler and frequency of the device.  
 ...  
 So PWM frequency must be identical, duty cycle may be different.  
