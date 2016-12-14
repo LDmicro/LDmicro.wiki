@@ -6,7 +6,7 @@ By default LDmicro enables pull-up resistors on all digital inputs X.
 
 So when you need a button, you simply connect them to the microcontroller pins. Without any additional resistors, like here  
 ![image](https://cloud.githubusercontent.com/assets/13471441/21177324/5462475a-c1f3-11e6-9f91-02a4c657e06c.png)  
-This buttons is "Normal open".
+1) This buttons is "Normal open".  
 When button is unpressed, then pin input level is HI (near Vcc).  
 When button is pressed down, then pin input level is LO (near GND).  
 
@@ -17,5 +17,12 @@ Also you should set checkbox 'Set Hi input level before simulation'. This sets i
 ![image](https://cloud.githubusercontent.com/assets/13471441/21178030/5d3d4458-c1f6-11e6-85d2-cb6c00fd804d.png)  
 If you not set Hi input level before simulation, then Xthree=0 is negate to 1 and start Tdebounce3.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/21178228/3a0c71d8-c1f7-11e6-9dc4-bb1271c1f084.png)  
+
+2) SW1 is "Normal closed".  
+When button is unpressed, then pin input level is LO (near GND).  
+When button is pressed down, then pin input level is HI (near Vcc thru the internal pull-up resistor).  
+![image](https://cloud.githubusercontent.com/assets/13471441/21180067/e8ade692-c1ff-11e6-9b31-09049fd16eae.png)  
+Then in LDmicro you do not needs to negate input Xsensor to normal logic.  
+![image](https://cloud.githubusercontent.com/assets/13471441/21180106/1bcd9d7e-c200-11e6-96ef-2378bba71b80.png)  
 
 Use an external resistor RpuExt (See Figure 14.1), if there is no internal pull-up.  
