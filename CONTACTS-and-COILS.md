@@ -10,4 +10,4 @@ This look more informative. What do you think?
 ![image](https://cloud.githubusercontent.com/assets/13471441/21286455/ff5a0fc4-c45c-11e6-8bf8-de3973c7f438.png)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/21286460/26f8a31a-c45d-11e6-95cc-0816210c62c5.png)  
 
-The discussion is conducted in  
+The discussion is conducted in [LDmicro Forum](http://cq.cx/ladder-forum.pl?action=viewthread&parent=5846)  
