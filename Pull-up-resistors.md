@@ -1,3 +1,5 @@
+Read before [Pull up resistor / Pull down resistor](http://www.resistorguide.com/pull-up-resistor_pull-down-resistor/)
+
 Note: Not all microcontroller ports have a internal pull-up resistors. See datasheets of the controller.  
 
 Port is an 8-bit bi-directional I/O port with internal pull-up resistors (selected for each pin separately).  
