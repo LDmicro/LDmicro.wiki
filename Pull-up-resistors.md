@@ -1,4 +1,6 @@
-Read before [Pull up resistor / Pull down resistor](http://www.resistorguide.com/pull-up-resistor_pull-down-resistor/)
+Read before:  
+[Pull up resistor / Pull down resistor](http://www.resistorguide.com/pull-up-resistor_pull-down-resistor/)  
+[Pull-up Resistors](http://www.electronics-tutorials.ws/logic/pull-up-resistor.html)  
 
 Note: Not all microcontroller ports have a internal pull-up resistors. See datasheets of the controller.  
 
