@@ -12,6 +12,7 @@ Asm, hex, Proteus7 and others files in zip.
 [pwm_Atmega2560.zip](https://github.com/LDmicro/LDmicro/files/575376/pwm_Atmega2560.zip)  
 
 **Addition 1. Three phase sine wave based on the hardware PWM Timer1 ATmega32U4.**  
+Use SW1 XFx2 as sinus wave frequency multiplier x 2.  
 ![atmega32u4_pwm](https://cloud.githubusercontent.com/assets/13471441/22368925/c9052ea4-e491-11e6-9df8-866b70974546.JPG)  
 ![pwm1_atmega32u4](https://cloud.githubusercontent.com/assets/13471441/22368964/e6938f1a-e491-11e6-8ca1-36dee32e91cd.JPG)  
 [pwm1_ATmega32U4.zip](https://github.com/LDmicro/LDmicro/files/735052/pwm1_ATmega32U4.zip)  
