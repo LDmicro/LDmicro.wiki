@@ -9,10 +9,14 @@ Wake up by external interrupt on INT0(PD2), INT1(PD3) pins.
 Tested in Proteus.  
 Tested Atmega328 at Arduino Nano board.  
 
-**Addition 1.** SLEEP operation is implemented for PIC.  
+**Addition 1.** SLEEP operation is implemented for PIC's MCU.  
 Tested only with PIC16F877 in Proteus.  
 Wake-up owing to external interrupt on rising edge of RB0/INT pin.  
 SLEEP operation don't affect MCU IO pins and others LDmicro operations.  
+
+**Addition 2.** SLEEP operation is implemented for ATmega32U4.  
+Tested in Proteus v8.4 [slep_ATmega32U4.zip](https://github.com/LDmicro/LDmicro/files/736348/slep_ATmega32U4.zip)  
+Wake up by external interrupt on INT0(PD2), INT1(PD3) pins.  
 
 According to the Internet  
 ![avr sleep current](https://cloud.githubusercontent.com/assets/13471441/20973974/514de056-bca3-11e6-8470-113d4cdc7862.JPG)  
