@@ -26,14 +26,13 @@ Inputs, outputs, ADC, PWM, EEPROM, UART are working.
 Tested at ATmega8.  
 Tested at ATmega328p on the Arduino Nano.  
 
-Added Arduino Mega 2560 (ATMega2560 based), tested in Proteus v7.  
+**Addition 1.** Arduino Mega 2560 (ATMega2560 based), tested in Proteus v7.  
 ![asm_demo_mega2560](https://cloud.githubusercontent.com/assets/13471441/19488326/094299ba-956f-11e6-9d54-3b75f006c280.JPG)
 [asm_demo_mega2560.zip](https://drive.google.com/open?id=0BxPM0nxFWWU-RTBEbnNPRHlVMW8)  
 It contains LD, asm, hex, Proteus7 model.  
 
-Added ATmega32U4, tested in Proteus.  
+**Addition 2.** ATmega32U4, tested in Proteus.  
 ![asm_demo_atmega32u4](https://cloud.githubusercontent.com/assets/13471441/22302597/16f203ea-e338-11e6-8b20-308c4fcac093.JPG)  
 LD, asm, hex, Proteus v8.5 model [asm_demo_ATmega32U4.zip](https://github.com/LDmicro/LDmicro/files/730983/asm_demo_ATmega32U4.zip)  
 
-Not tested with PIC's :-1:   
 Send you own ld file to LDmicro.GitHub@gmail.com and receive asm file.  
