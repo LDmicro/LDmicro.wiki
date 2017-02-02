@@ -30,7 +30,7 @@ Forward.
 Backward.
 ![image](https://cloud.githubusercontent.com/assets/13471441/22571001/78c8a6b8-e9a6-11e6-9416-629791697541.png)  
 
-Schematic of Wave drive, Full-step drive, Half-step drive are identical.[See](https://www.google.com.ua/search?q=unipolar+stepper+motor+driver+circuit+using+mosfet&newwindow=1&rlz=1C1AOHY_ruUA708UA708&espv=2&biw=1280&bih=929&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi22eXow_LRAhWEApoKHUt5BQ4Q_AUICCgB)  
+Unipolar schematics for wave, full-step and half-step drives are identical. [See](https://www.google.com.ua/search?q=unipolar+stepper+motor+driver+circuit+using+mosfet&newwindow=1&rlz=1C1AOHY_ruUA708UA708&espv=2&biw=1280&bih=929&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi22eXow_LRAhWEApoKHUt5BQ4Q_AUICCgB)  
 
 Unipolar driver more simple than bipolar driver.  
 Unipolar driver deliver less torque (< ~40%) than  bipolar driver.  
