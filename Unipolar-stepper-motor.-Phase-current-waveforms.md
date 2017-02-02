@@ -10,6 +10,7 @@ Xdir button sets the direction of rotation of motor: the direct direction
 and reverse direction.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/22569234/724fd894-e99f-11e6-9612-902868e69623.png)  
 
+
 **Full-step drive (two phases on).**  
 Rotational speed and number of steps  is same as the wave drive.  
 Motor can provide its maximum rated torque.  
