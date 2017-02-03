@@ -1,3 +1,4 @@
+![unipolar](https://cloud.githubusercontent.com/assets/13471441/22584667/43f70c58-e9fc-11e6-9cff-93134722b427.GIF)  
 This picture is taken from the page [Stepper motor](https://en.wikipedia.org/wiki/Stepper_motor)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/22568901/3bbb843c-e99e-11e6-96f7-158882e5fac4.png)  
 
@@ -36,5 +37,8 @@ Unipolar schematics for wave, full-step and half-step drives are identical. [See
 
 Unipolar driver more simple than bipolar driver.  
 Unipolar driver deliver less torque (< ~40%) than  bipolar driver.  
+![unipolar_ill_01](https://cloud.githubusercontent.com/assets/13471441/22584708/7f071626-e9fc-11e6-8abb-30c147f966ce.jpg)  
+Bipolar stepper motors with 6 and 8 leads can be connected to unipolar driver.  
+![unipolar_ill_02_edited](https://cloud.githubusercontent.com/assets/13471441/22585043/6c34ec6a-e9fe-11e6-8f01-fabce4e54b65.JPG)  
 
 Any questions to LDmicro.GitHub@gmail.com.  
