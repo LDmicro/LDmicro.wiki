@@ -23,6 +23,7 @@ Direction: left.
 [STEP_FULL.ZIP](https://drive.google.com/file/d/0BxPM0nxFWWU-ZzB3WENzNFBYQkE/view?usp=sharing)
 
 **Half-stepping (one-two-one-two... phases on).**  
+![stepperfullhalf](https://cloud.githubusercontent.com/assets/13471441/22585652/8076b002-ea01-11e6-94dc-9ae71d491e52.JPG)  
 The angular resolution is increased twice.  
 Number of steps increased twice, speed decreased twice (with same T1 TCY timer).  
 Engine torque is smaller (about 70%) in a position in which only one phase is turned on.  
