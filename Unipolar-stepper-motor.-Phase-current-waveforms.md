@@ -9,7 +9,7 @@ Xdir button sets the direction of rotation of motor: the direct direction
 ![image](https://cloud.githubusercontent.com/assets/13471441/22569212/53ace864-e99f-11e6-9eaa-696bdca20002.png)  
 and reverse direction.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/22569234/724fd894-e99f-11e6-9612-902868e69623.png)  
-
+[STEP_WAVE.ZIP](https://drive.google.com/file/d/0BxPM0nxFWWU-NHlpMGViczlxME0/view?usp=sharing)
 
 **Full-step drive (two phases on).**  
 Rotational speed and number of steps  is same as the wave drive.  
@@ -19,6 +19,7 @@ Direction: right.
 ![image](https://cloud.githubusercontent.com/assets/13471441/22570004/4d09e536-e9a2-11e6-89c7-1599001449a2.png)  
 Direction: left.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/22570088/a2650c4a-e9a2-11e6-88c8-dbedc66d9161.png)  
+[STEP_FULL.ZIP](https://drive.google.com/file/d/0BxPM0nxFWWU-ZzB3WENzNFBYQkE/view?usp=sharing)
 
 **Half-stepping (one-two-one-two... phases on).**  
 The angular resolution is increased twice.  
@@ -29,6 +30,7 @@ Forward.
 ![image](https://cloud.githubusercontent.com/assets/13471441/22570889/0274ab10-e9a6-11e6-9688-50ddc9f0427c.png)  
 Backward.
 ![image](https://cloud.githubusercontent.com/assets/13471441/22571001/78c8a6b8-e9a6-11e6-9416-629791697541.png)  
+[STEP_HALF.ZIP](https://drive.google.com/file/d/0BxPM0nxFWWU-NGFBTm1fbm5qZ3M/view?usp=sharing)
 
 Unipolar schematics for wave, full-step and half-step drives are identical. [See](https://www.google.com.ua/search?q=unipolar+stepper+motor+driver+circuit+using+mosfet&newwindow=1&rlz=1C1AOHY_ruUA708UA708&espv=2&biw=1280&bih=929&source=lnms&tbm=isch&sa=X&ved=0ahUKEwi22eXow_LRAhWEApoKHUt5BQ4Q_AUICCgB)  
 
