@@ -16,10 +16,11 @@ Pin RA7 is OSC1 and RA6 is OSC2 and are used to connect the high speed crystal/r
 [UsbPicProg a free and open source usb pic programmer](http://usbpicprog.org/)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/22887578/4c1470a8-f20b-11e6-9bc0-c9525886c3f5.png)  
 
+**Example 1**  
 You can change the configuration bits to the value 0x3F50.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/22931085/00d983aa-f2cc-11e6-9e04-0506a7105ab5.png)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/22931698/4789fd00-f2ce-11e6-8b7a-f0e6b0619dac.png)  
-And you get 16 I/O pins instead of 13 pins by default.  
+And you get **16 I/O pins** instead of 13 pins by default.  
 Note: The pin RA5 can only be **input** pin.  
 
 A software programmable dual-speed oscillator mode is provided when the PIC16F628 is configured in the INTOSC oscillator mode. This feature allows users to dynamically toggle the oscillator speed between **4 MHz and 48 kHz** nominal in the INTOSC_IO mode.  
@@ -27,3 +28,6 @@ A software programmable dual-speed oscillator mode is provided when the PIC16F62
 Set new configuration bits to the 0x3F50 value and 4МHz crystal frequency in 'PLC configuration' dialog.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/22931973/5b3dc718-f2cf-11e6-94b4-c1cd7336e657.png)  
 
+To select oscillator speed 48 kHz 
+
+**Example 2**  
