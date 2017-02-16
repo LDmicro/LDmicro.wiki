@@ -52,12 +52,3 @@ Set new configuration bits to the 0x3F54 value and 8 MHz MCU crystal frequency i
 
 [zip]()  
 
-
-tmp  
-![image](https://cloud.githubusercontent.com/assets/13471441/23022955/1ba51a00-f45c-11e6-9be6-baa6afe2e97c.png)  
-![image](https://cloud.githubusercontent.com/assets/13471441/22931973/5b3dc718-f2cf-11e6-94b4-c1cd7336e657.png)  
-![image](https://cloud.githubusercontent.com/assets/13471441/23020376/72f1d04e-f44f-11e6-8742-5fe8d0df8ec0.png)  
-![image](https://cloud.githubusercontent.com/assets/13471441/22931085/00d983aa-f2cc-11e6-9e04-0506a7105ab5.png)  
-![image](https://cloud.githubusercontent.com/assets/13471441/22931698/4789fd00-f2ce-11e6-8b7a-f0e6b0619dac.png)  
-![image](https://cloud.githubusercontent.com/assets/13471441/23020944/18f29b3e-f452-11e6-8c63-5228b8cbb4de.png)  
-(Configuration Word(s)) 
