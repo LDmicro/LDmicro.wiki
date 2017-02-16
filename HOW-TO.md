@@ -1,8 +1,7 @@
-[HOW TO: LDmicro generate time intervals and output signals frequencies](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-LDmicro-generate-time-intervals-and-output-signals-frequencies)
+[HOW TO: LDmicro generate time intervals and output signals frequencies](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-LDmicro-generate-time-intervals-and-output-signals-frequencies)  
 
-[HOW TO: Using LDmicro and Arduino board without an Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Using-LDmicro-and-Arduino-board-without-an-Arduino-software)
-
-[HOW TO: Integrate LDmicro and Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-Arduino-software)
+[HOW TO: Using LDmicro and Arduino board without an Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Using-LDmicro-and-Arduino-board-without-an-Arduino-software)  
+[HOW TO: Integrate LDmicro and Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-Arduino-software)  
 
 [HOW TO: Integrate LDmicro and AVR Studio or PIC MPLAB software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-AVR-Studio-or-PIC-MPLAB-software)  
 
@@ -20,4 +19,9 @@
 [HOW TO: Bluetooth1](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Bluetooth1)  
 [HOW TO: RF (315MHz, 418MHz, 433MHz, 915MHz) modules with PIC's and AVR's](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-RF-(315MHz,-418MHz,-433MHz,-915MHz)-modules-with-PIC's-and-AVR's)  
 
-[SLEEP example](https://github.com/LDmicro/LDmicro/wiki/SLEEP-example)  
+[Unipolar stepper motor. Phase current waveforms](https://github.com/LDmicro/LDmicro/wiki/Unipolar-stepper-motor.-Phase-current-waveforms)  
+[Bipolar stepper motor. Phase current waveforms](https://github.com/LDmicro/LDmicro/wiki/Bipolar-stepper-motor.-Phase-current-waveforms)  
+
+WDT & [SLEEP example](https://github.com/LDmicro/LDmicro/wiki/SLEEP-example)  
+WDT & [PIC Configuration Bits](https://github.com/LDmicro/LDmicro/wiki/PIC-Configuration-Bits)  
+
