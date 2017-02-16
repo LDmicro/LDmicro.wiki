@@ -38,7 +38,7 @@ Element MOV(#0x8E:=0x03) copies 0x03 immediate value to the hardware PCON regist
 Tested in Proteus.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23031157/a6f9adca-f478-11e6-98cb-c7e5350df5f4.png)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23023226/2e135a52-f45d-11e6-9fd5-34542837bda7.png)  
-[zip]()  
+[zip](https://drive.google.com/file/d/0BxPM0nxFWWU-U29aTThsdkhwQWc/view?usp=sharing)  
 
 **Example 2**  
 Demonstrates: Select PIC16F819 internal oscillator 8 MHz, watchdog timer (WDT) resets processor from the programm deadlock (LOCK).  
@@ -48,12 +48,12 @@ You can change the configuration bits to the value **0x3F54**.
 ![image](https://cloud.githubusercontent.com/assets/13471441/23032996/1f2d26ea-f47f-11e6-81a9-1f7ad24a299f.png)  
 Set new configuration bits to the 0x3F54 value and 8 MHz MCU crystal frequency in 'PLC configuration' dialog.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23033174/c51a9a24-f47f-11e6-8364-90151012b439.png)  
-After reset the internal precision oscillator provides a 31.25 kHz system clock.  
-To select oscillator speed 8 MHz you need set bit 6-4 IRCF2:IRCF0: Internal Oscillator Frequency Select bits
+After reset the internal precision oscillator provides a 31.25 kHz system clock. To select oscillator speed 8 MHz you need set  
+bits 6-4 IRCF2:IRCF0: (Internal Oscillator Frequency Select bits)  
 in OSCCON: OSCILLATOR CONTROL REGISTER (ADDRESS 8Fh). MOV(#0x8F:=0x70)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23041976/914d8696-f49f-11e6-89b1-f7af27a01146.png)  
 Tested in Proteus.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23042240/8ddb85fc-f4a0-11e6-9920-4159514fb0e8.png)  
 
-[zip]()  
+[zip](https://drive.google.com/file/d/0BxPM0nxFWWU-cDJZMm5vNGp6WUk/view?usp=sharing)  
 
