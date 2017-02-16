@@ -38,12 +38,20 @@ Element MOV(#0x8E:=0x03) copies 0x03 immediate value to the hardware PCON regist
 Tested in Proteus.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23031157/a6f9adca-f478-11e6-98cb-c7e5350df5f4.png)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23023226/2e135a52-f45d-11e6-9fd5-34542837bda7.png)  
-[]()
+[zip]()  
 
 **Example 2**  
-Demonstrates: Select PIC16F819 internal oscillator 8 MHz.  
+Demonstrates: Select PIC16F819 internal oscillator 8 MHz, watchdog timer (WDT) resets processor from the programm deadlock (LOCK).  
 The configuration bits of **PIC16F819** has the predefined values **0x3F42**.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23032361/bf0ef3f8-f47c-11e6-924f-2ff331e24aa5.png)  
+You can change the configuration bits to the value **0x3F54**.   
+![image](https://cloud.githubusercontent.com/assets/13471441/23032996/1f2d26ea-f47f-11e6-81a9-1f7ad24a299f.png)  
+Set new configuration bits to the 0x3F54 value and 8 MHz MCU crystal frequency in 'PLC configuration' dialog.  
+![image](https://cloud.githubusercontent.com/assets/13471441/23033174/c51a9a24-f47f-11e6-8364-90151012b439.png)  
+
+
+[zip]()  
+
 
 tmp  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23022955/1ba51a00-f45c-11e6-9be6-baa6afe2e97c.png)  
