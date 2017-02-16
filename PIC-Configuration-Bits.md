@@ -18,8 +18,8 @@ To calculate the configuration bits (word(s)), you can use several software prod
 ![image](https://cloud.githubusercontent.com/assets/13471441/22887578/4c1470a8-f20b-11e6-9bc0-c9525886c3f5.png)  
 
 **Example 1**  
-Demonstrates: internal oscillator 48 kHz, 16 I/O pins on PIC16F628, watchdog timer (WDT) resets processor from the programm deadlock (LOCK),  how determine the cause of the reset.  
-You can change the configuration bits of **PIC16F628** to the value 0x3F54.  
+Demonstrates: PIC16F628 internal oscillator 48 kHz, 16 I/O pins, watchdog timer (WDT) resets processor from the programm deadlock (LOCK),  how determine the cause of the reset.  
+You can change the configuration bits of **PIC16F628** to the value **0x3F54**.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23020716/060ac75e-f451-11e6-9f56-cf64d892affe.png)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23020776/54f82f0a-f451-11e6-8373-7b30beb4bc79.png)  
 And you get **16 I/O pins** instead of 13 pins by default.  
@@ -36,13 +36,17 @@ in PCON – POWER CONTROL REGISTER (ADDRESS: 8Eh).
 Element MOV(#0x8E:=0x03) copies 0x03 immediate value to the hardware PCON register to clear bit 3 and set bit 0 and bit 1.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23020877/ccc04554-f451-11e6-8105-9c0ccd86eda5.png)  
 Tested in Proteus.  
-![image](https://cloud.githubusercontent.com/assets/13471441/23022955/1ba51a00-f45c-11e6-9be6-baa6afe2e97c.png)  
+![image](https://cloud.githubusercontent.com/assets/13471441/23031157/a6f9adca-f478-11e6-98cb-c7e5350df5f4.png)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23023226/2e135a52-f45d-11e6-9fd5-34542837bda7.png)  
 []()
 
 **Example 2**  
+Demonstrates: Select PIC16F819 internal oscillator 8 MHz.  
+The configuration bits of **PIC16F819** has the predefined values **0x3F42**.  
+![image](https://cloud.githubusercontent.com/assets/13471441/23032361/bf0ef3f8-f47c-11e6-924f-2ff331e24aa5.png)  
 
 tmp  
+![image](https://cloud.githubusercontent.com/assets/13471441/23022955/1ba51a00-f45c-11e6-9be6-baa6afe2e97c.png)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/22931973/5b3dc718-f2cf-11e6-94b4-c1cd7336e657.png)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23020376/72f1d04e-f44f-11e6-8742-5fe8d0df8ec0.png)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/22931085/00d983aa-f2cc-11e6-9e04-0506a7105ab5.png)  
