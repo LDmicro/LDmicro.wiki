@@ -7,8 +7,8 @@ For example, the configuration bits of **PIC16F628** has the predefined values *
 ![image](https://cloud.githubusercontent.com/assets/13471441/22929398/27eb643e-f2c4-11e6-8c64-5979e760c309.png)  
 In the HEX file configuration bits are stored in little endian byte order.   
 ![image](https://cloud.githubusercontent.com/assets/13471441/22929890/9595ceb4-f2c6-11e6-813a-7222601046f1.png)  
-The pin RA5 function is _MCLR and is used for processor reset.  
-Pin RA7 is OSC1 and RA6 is OSC2 and are used to connect the high speed crystal/resonator.  
+By default, the pin RA5 function is _MCLR and is used for processor reset,  
+pin RA7 is OSC1 and RA6 is OSC2 and are used to connect the high speed crystal/resonator.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/22929703/ad24ae84-f2c5-11e6-89f0-a9ae9a1f8f6b.png)  
 
 To calculate the configuration bits (word(s)), you can use several software products:  
@@ -18,7 +18,7 @@ To calculate the configuration bits (word(s)), you can use several software prod
 ![image](https://cloud.githubusercontent.com/assets/13471441/22887578/4c1470a8-f20b-11e6-9bc0-c9525886c3f5.png)  
 
 **Example 1**  
-Demonstrates: internal oscillator 48 kHz, 16 I/O pins on PIC16F628, watchdog timer (WDT) resets processor from the programm deadlock (LOCK).  
+Demonstrates: internal oscillator 48 kHz, 16 I/O pins on PIC16F628, watchdog timer (WDT) resets processor from the programm deadlock (LOCK),  how determine the cause of the reset.  
 You can change the configuration bits of **PIC16F628** to the value 0x3F54.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23020716/060ac75e-f451-11e6-9f56-cf64d892affe.png)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23020776/54f82f0a-f451-11e6-8373-7b30beb4bc79.png)  
@@ -33,9 +33,12 @@ Set new configuration bits to the 0x3F54 value and 48 kHz MCU crystal frequency 
 After reset the internal precision oscillator provides a 4 MHz (nominal) system clock.  
 To select oscillator speed 48 kHz you need to clear bit 3 OSCF: INTOSC Oscillator Frequency bit  
 in PCON – POWER CONTROL REGISTER (ADDRESS: 8Eh).  
-Element MOV(#0x8E:=0x03) copies 0x03 immediate value to the hardware PCON register to clear bit 3  
-and set bit 0 and bit 1.  
+Element MOV(#0x8E:=0x03) copies 0x03 immediate value to the hardware PCON register to clear bit 3 and set bit 0 and bit 1.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23020877/ccc04554-f451-11e6-8105-9c0ccd86eda5.png)  
+Tested in Proteus.  
+![image](https://cloud.githubusercontent.com/assets/13471441/23022955/1ba51a00-f45c-11e6-9be6-baa6afe2e97c.png)  
+![image](https://cloud.githubusercontent.com/assets/13471441/23023226/2e135a52-f45d-11e6-9fd5-34542837bda7.png)  
+[]()
 
 **Example 2**  
 
