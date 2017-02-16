@@ -38,7 +38,7 @@ Element MOV(#0x8E:=0x03) copies 0x03 immediate value to the hardware PCON regist
 Tested in Proteus.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23031157/a6f9adca-f478-11e6-98cb-c7e5350df5f4.png)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23023226/2e135a52-f45d-11e6-9fd5-34542837bda7.png)  
-[zip](https://drive.google.com/file/d/0BxPM0nxFWWU-U29aTThsdkhwQWc/view?usp=sharing)  
+LD,HEX,asm in [PIC16F628_48kHz.zip](https://drive.google.com/file/d/0BxPM0nxFWWU-U29aTThsdkhwQWc/view?usp=sharing)  
 
 **Example 2**  
 Demonstrates: Select PIC16F819 internal oscillator 8 MHz, watchdog timer (WDT) resets processor from the programm deadlock (LOCK).  
@@ -54,6 +54,6 @@ in OSCCON: OSCILLATOR CONTROL REGISTER (ADDRESS 8Fh). MOV(#0x8F:=0x70)
 ![image](https://cloud.githubusercontent.com/assets/13471441/23041976/914d8696-f49f-11e6-89b1-f7af27a01146.png)  
 Tested in Proteus.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23042240/8ddb85fc-f4a0-11e6-9920-4159514fb0e8.png)  
+LD,HEX,asm in [PIC16F819_intosc8MHz.zip](https://drive.google.com/file/d/0BxPM0nxFWWU-cDJZMm5vNGp6WUk/view?usp=sharing)  
 
-[zip](https://drive.google.com/file/d/0BxPM0nxFWWU-cDJZMm5vNGp6WUk/view?usp=sharing)  
-
+Any questions to LDmicro.GitHub@gmail.com  
