@@ -48,7 +48,8 @@ You can change the configuration bits to the value **0x3F54**.
 ![image](https://cloud.githubusercontent.com/assets/13471441/23032996/1f2d26ea-f47f-11e6-81a9-1f7ad24a299f.png)  
 Set new configuration bits to the 0x3F54 value and 8 MHz MCU crystal frequency in 'PLC configuration' dialog.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23033174/c51a9a24-f47f-11e6-8364-90151012b439.png)  
-
+![image](https://cloud.githubusercontent.com/assets/13471441/23041976/914d8696-f49f-11e6-89b1-f7af27a01146.png)  
+![image](https://cloud.githubusercontent.com/assets/13471441/23041918/681dd208-f49f-11e6-9f03-cf82267f3ebc.png)  
 
 [zip]()  
 
