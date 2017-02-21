@@ -9,5 +9,6 @@ a = 65793(0x010101), c = 4282663(0x415927), m = 2^23(0x800000).
 ![image](https://cloud.githubusercontent.com/assets/13471441/23170987/e2131d8a-f859-11e6-86b1-d201f8e11ef2.png)  
 
 LD, HEX, ASM, Proteus in [RAND.ZIP](https://github.com/LDmicro/LDmicro/files/790555/RAND.ZIP)  
+[AVI demo](https://drive.google.com/file/d/0BxPM0nxFWWU-blJnNUJ3ekRQZG8/view?usp=sharing)  
 
 Any questions to LDmicro.GitHub@gmail.com  
