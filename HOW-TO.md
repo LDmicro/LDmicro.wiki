@@ -24,4 +24,4 @@
 
 WDT & [SLEEP example](https://github.com/LDmicro/LDmicro/wiki/SLEEP-example)  
 WDT & [PIC Configuration Bits](https://github.com/LDmicro/LDmicro/wiki/PIC-Configuration-Bits)  
-
+[PIC Configuration Bits (part 2)](https://github.com/LDmicro/LDmicro/wiki/PIC-Configuration-Bits-(part-2))  
