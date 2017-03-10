@@ -10,4 +10,18 @@ t1(max) = 0.1ms * 70 = 7 ms
 Proteus
 ![image](https://cloud.githubusercontent.com/assets/13471441/23776386/af747e66-0536-11e7-9d2f-9448b2bfcc13.png)  
 
+Start-Work-Stop  
+[softstart1.avi](https://drive.google.com/file/d/0BxPM0nxFWWU-aG5tc05Yc01aeXM/view?usp=sharing)  
+
+![image](https://cloud.githubusercontent.com/assets/13471441/23790930/ca21ebe2-0589-11e7-9b45-46f353c56473.png)  
+Acceleration (deceleration) time T0 = 70 * 8.3ms = 581ms  
+
+There is jitter since the numbers are not multiple 100000/60=166.66666666666  
+[softstart2.avi](https://drive.google.com/file/d/0BxPM0nxFWWU-akdQNXlqLXE1M1U/view?usp=sharing)  
+
+The problem is very short PLC cycle = 0.1ms, duty of PLC cycle near 40%. Big LD program can't fit in 0.1ms.  
+![softstart2](https://cloud.githubusercontent.com/assets/13471441/23789414/641156ea-0583-11e7-851d-248179a8eb2f.JPG)  
+
 LD, hex, Proteus8.4 [SOFTSTART.ZIP](https://drive.google.com/file/d/0BxPM0nxFWWU-WjNoU01TTndiQzQ/view?usp=sharing)  
+
+Any questions to LDmicro.GitHub@gmail.com.  
