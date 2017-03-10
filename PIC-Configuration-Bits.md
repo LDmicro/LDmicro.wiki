@@ -56,4 +56,6 @@ Tested in Proteus.
 ![image](https://cloud.githubusercontent.com/assets/13471441/23042240/8ddb85fc-f4a0-11e6-9920-4159514fb0e8.png)  
 LD,HEX,asm in [PIC16F819_intosc8MHz.zip](https://drive.google.com/file/d/0BxPM0nxFWWU-cDJZMm5vNGp6WUk/view?usp=sharing)  
 
+[Editing PIC Configuration Bits (part 2)](https://github.com/LDmicro/LDmicro/wiki/PIC-Configuration-Bits-(part-2))  
+
 Any questions to LDmicro.GitHub@gmail.com  
