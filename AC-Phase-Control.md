@@ -1,31 +1,31 @@
-[AC Phase Control](http://playground.arduino.cc/Main/ACPhaseControl)  
-![ACwave](https://cloud.githubusercontent.com/assets/13471441/23775297/aa630434-0530-11e7-9735-b38e29fc8ae1.png)  
-t2 = will be constant determined by a minimum requirement of the traic.  
-t3 = (1/60Hz)/2 = 8.3(3)ms constant.
-So  
-if t1 = 8.3ms - 1ms - t2 = 7 ms  сorresponds to near 15-20 Vac  
-if t1 = 0ms сorresponds to 110 Vac  
+See [AC Phase Control](http://playground.arduino.cc/Main/ACPhaseControl)  
+![ACwave](https://cloud.githubusercontent.com/assets/13471441/23837094/78677b56-078b-11e7-9c82-d3f2b4c1369e.png)  
+T2 = will be constant determined by a minimum requirement of the traic.  
+T3 = (1/60Hz)/2 = 8.3(3)ms constant.  
+
+if T1 = 0ms сorresponds to 110 Vac  
+if T1 = 8.3ms - 1ms - t2 = 7 ms  сorresponds to near 15-20 Vac  
+
+Discretization of the time and quantization the voltage by level.  
+![image1](https://cloud.githubusercontent.com/assets/13471441/23836976/5dd696fc-0789-11e7-9c84-095be95d0bcc.png)  
+![image2](https://cloud.githubusercontent.com/assets/13471441/23836978/5dda7b14-0789-11e7-9339-75f552c996cc.png)  
+The required acceleration (deceleration) time T0 is 1 second.  
+
+Time discretization depend on "Zero crossing" signal. Nz = 1 s / 8.3(3) = 120.  
+Required Step level is 0.1ms. PLC cycle time is equal to Step level = 0.1ms.  
+Quantization by level depend on required Step level 0.1ms. Nl = 7ms / 0.1ms = 70.  
+Actual number of steps N = min(Nz, Nl) = 70.  
+
+Multiplier K = round( T0 / (N * 8.3) ) = round( 1s / (70 * 8.3ms) ) = 2  
+Actual acceleration (deceleration) time T0 is  
+T0 = N * K * 8.3ms = 70 * 2 * 8.3ms = 1.16s  
+
 ![image](https://cloud.githubusercontent.com/assets/13471441/23775534/d8b3b0ee-0531-11e7-8d1f-b3a0c69fa0fa.png)  
 Proteus
 ![image](https://cloud.githubusercontent.com/assets/13471441/23776386/af747e66-0536-11e7-9d2f-9448b2bfcc13.png)  
 
 Start-Work-Stop  
 [softstart1.avi](https://drive.google.com/file/d/0BxPM0nxFWWU-aG5tc05Yc01aeXM/view?usp=sharing)  
-
-Time discretization and quantization by level.  
-
-Time discretization depend on "Zero crossing" signal. Nz = 1 s / 8.3(3) = 120  
-Required Step level t1stlv is 0.1ms. PLC cycle time is equal to Step level = 0.1ms.  
-t1(max) = 0.1ms * 70 = 7 ms  
-
-Quantization by level depend on required level step 0.1ms. Nl = 7ms / 0.1ms = 70  
-Actual N = min(Nz, Nl) = 70  
-
-![image](https://cloud.githubusercontent.com/assets/13471441/23790930/ca21ebe2-0589-11e7-9b45-46f353c56473.png)  
-The required acceleration (deceleration) time T0 is 1 second.  
-K = round( T0 / (N * 8.3) ) = round( 1s / (70 * 8.3ms) ) = 2  
-Actual acceleration (deceleration) time T0 is  
-T0 = N * K * 8.3ms = 70 * 2 * 8.3ms = 1.16s  
 
 **Note 1**  
 There is **jitter** near 1 time PLC cycle since the external "Zero crossing" and  internal "PLC cycle" signals are not synchronous. Compliance with the condition **Duration of "Zero crossing" signal > "PLC cycle time"** is required  to detect "Zero crossing" signal in each PLC cycle.
