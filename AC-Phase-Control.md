@@ -20,12 +20,14 @@ Multiplier K = round( T0 / (N * 8.3) ) = round( 1s / (70 * 8.3ms) ) = 2
 Actual acceleration (deceleration) time T0 is  
 T0 = N * K * 8.3ms = 70 * 2 * 8.3ms = 1.16s  
 
+**Version 1**  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23775534/d8b3b0ee-0531-11e7-8d1f-b3a0c69fa0fa.png)  
 Proteus
 ![image](https://cloud.githubusercontent.com/assets/13471441/23776386/af747e66-0536-11e7-9d2f-9448b2bfcc13.png)  
 
 Start-Work-Stop  
 [softstart1.avi](https://drive.google.com/file/d/0BxPM0nxFWWU-aG5tc05Yc01aeXM/view?usp=sharing)  
+LD, hex, Proteus8.4 [SOFTSTART.ZIP](https://drive.google.com/file/d/0BxPM0nxFWWU-WjNoU01TTndiQzQ/view?usp=sharing)  
 
 **Note 1**  
 There is **jitter** near 1 time PLC cycle since the external "Zero crossing" and  internal "PLC cycle" signals are not synchronous. Compliance with the condition **Duration of "Zero crossing" signal > "PLC cycle time"** is required  to detect "Zero crossing" signal in each PLC cycle.
@@ -38,6 +40,7 @@ There is **jitter** near 1 time PLC cycle since the external "Zero crossing" and
 The **problem** is very short PLC cycle = 0.1ms, duty of PLC cycle near 40%. Big LD program can't fit in 0.1ms.  
 ![softstart2](https://cloud.githubusercontent.com/assets/13471441/23789414/641156ea-0583-11e7-851d-248179a8eb2f.JPG)  
 
-LD, hex, Proteus8.4 [SOFTSTART.ZIP](https://drive.google.com/file/d/0BxPM0nxFWWU-WjNoU01TTndiQzQ/view?usp=sharing)  
+**Version 2**  
+LD, hex, Proteus8.4 [SOFTSTART2.ZIP](https://drive.google.com/file/d/0BxPM0nxFWWU-WjNoU01TTndiQzQ/view?usp=sharing)  
 
 Any questions to LDmicro.GitHub@gmail.com.  
