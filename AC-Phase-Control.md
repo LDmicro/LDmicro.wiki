@@ -16,9 +16,14 @@ Start-Work-Stop
 ![image](https://cloud.githubusercontent.com/assets/13471441/23790930/ca21ebe2-0589-11e7-9b45-46f353c56473.png)  
 Acceleration (deceleration) time T0 = 70 * 8.3ms = 581ms  
 
-There is jitter ~1ms since the numbers are not multiple 10kHz/60Hz=166.(6)  
-[softstart2.avi](https://drive.google.com/file/d/0BxPM0nxFWWU-akdQNXlqLXE1M1U/view?usp=sharing)  
+**Note 1**  
+There is **jitter** near 1 time PLC cycle since the external "Zero crossing" and  internal "PLC cycle" signals are not synchronous. Compliance with the condition **Duration of "Zero crossing" signal > "PLC cycle time"** is required  to detect "Zero crossing" signal in each PLC cycle.
 
+[softstart2.avi](https://drive.google.com/file/d/0BxPM0nxFWWU-akdQNXlqLXE1M1U/view?usp=sharing)  
+![image](https://cloud.githubusercontent.com/assets/13471441/23835569/561bcb88-0772-11e7-9ff8-c3a94452dca5.png)  
+![image](https://cloud.githubusercontent.com/assets/13471441/23835583/8b0e453c-0772-11e7-8925-a2df76ffa80e.png)  
+
+**Note 2**  
 The **problem** is very short PLC cycle = 0.1ms, duty of PLC cycle near 40%. Big LD program can't fit in 0.1ms.  
 ![softstart2](https://cloud.githubusercontent.com/assets/13471441/23789414/641156ea-0583-11e7-851d-248179a8eb2f.JPG)  
 
