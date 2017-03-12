@@ -1,4 +1,4 @@
-[See](https://github.com/LDmicro/LDmicro/wiki/PIC-Configuration-Bits)  
+[See part 1](https://github.com/LDmicro/LDmicro/wiki/PIC-Configuration-Bits)  
 
 **Example 3**  
 Select PIC16F88 internal oscillator 8 MHz  
