@@ -1,7 +1,7 @@
 See [AC Phase Control](http://playground.arduino.cc/Main/ACPhaseControl)  
 ![ACwave](https://cloud.githubusercontent.com/assets/13471441/23837094/78677b56-078b-11e7-9c82-d3f2b4c1369e.png)  
 T2 = will be constant determined by a minimum requirement of the traic.  
-T3 = (1/60Hz)/2 = 8.3(3)ms constant.  
+T3 = (1/60Hz)/2 = 8.3(3)ms constant is the "Zero crossing" signal.  
 
 if T1 = 0ms сorresponds to 110 Vac  
 if T1 = 8.3ms - 1ms - t2 = 7 ms  сorresponds to near 15-20 Vac  
