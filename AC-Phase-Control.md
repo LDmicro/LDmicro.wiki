@@ -14,7 +14,7 @@ The required acceleration (deceleration) time T0 is 1 second.
 Time discretization depend on "Zero crossing" signal. Nz = 1 s / 8.3(3) = 120.  
 Required Step level is 0.1ms. PLC cycle time is equal to Step level = 0.1ms.  
 Quantization by level depend on required Step level 0.1ms. Nl = 7ms / 0.1ms = 70.  
-Actual number of steps N = min(Nz, Nl) = 70.  
+Actual number of quantization steps N = min(Nz, Nl) = 70.  
 
 Multiplier K = round( T0 / (N * 8.3) ) = round( 1s / (70 * 8.3ms) ) = 2  
 Actual acceleration (deceleration) time T0 is  
