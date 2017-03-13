@@ -45,9 +45,9 @@ The **problem** is very short PLC cycle = 0.1ms, duty of PLC cycle near 40%. Big
 ![image](https://cloud.githubusercontent.com/assets/13471441/23848341/7d9fe172-07df-11e7-94e7-66edda4115cc.png)  
 LD, hex, Proteus8.4 [SOFTSTART2.ZIP](https://drive.google.com/file/d/0BxPM0nxFWWU-WjNoU01TTndiQzQ/view?usp=sharing)  
 If PLC cycle = 0.1ms is too short you can set it to  
-PLC cycle = 0.2ms, N = 35, K = 3  
-PLC cycle = 0.3ms, N = 23, K = 5  
-PLC cycle = 0.4ms, N = 17, K = 7  
-PLC cycle = 0.5ms, N = 14, K = 9  
+PLC cycle = 0.2ms, N = 35, K = 3, CK = 2  
+PLC cycle = 0.3ms, N = 23, K = 5, CK = 4  
+PLC cycle = 0.4ms, N = 17, K = 7, CK = 6  
+PLC cycle = 0.5ms, N = 14, K = 9, CK = 8  
 
 Any questions to LDmicro.GitHub@gmail.com.  
