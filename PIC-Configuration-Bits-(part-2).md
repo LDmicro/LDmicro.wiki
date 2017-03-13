@@ -10,7 +10,7 @@ RA6, RA7 - Bidirectional I/O pin.
 ![pic16f88intosc8mhz](https://cloud.githubusercontent.com/assets/13471441/23795466/8af39dac-059e-11e7-926f-0781c908ede8.JPG)  
 [PIC16F88intOsc8MHz.ZIP](https://github.com/LDmicro/LDmicro/files/833917/PIC16F88intOsc8MHz.ZIP)  
 
-Q: What is 0X72 in your example?  
+**Q:** What is 0X72 in your example?  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23850888/06e944d2-07ea-11e7-91d2-1fcdd54dc428.png)  
 
 Any questions to LDmicro.GitHub@gmail.com  
