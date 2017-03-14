@@ -3,8 +3,20 @@ See [AC Phase Control](http://playground.arduino.cc/Main/ACPhaseControl)
 T2 = will be constant determined by a minimum requirement of the traic.  
 T3 = (1/60Hz)/2 = 8.3(3)ms constant is the "Zero crossing" signal.  
 
-if T1 = 0ms сorresponds to 110 Vac  
-if T1 = 8.3ms - 1ms - t2 = 7 ms  сorresponds to near 15-20 Vac  
+T1 = 0ms(100%) сorresponds to 110 Vac  
+T1 = 1 ms сorresponds to 105.9 Vac  
+T1 = 2 ms сorresponds to 94.6 Vac  
+T1 = 3 ms сorresponds to 77.8 Vac  
+T1 = 4 ms сorresponds to 57.8 Vac  
+T1 = 4.2ms(50%) сorresponds to 55 Vac  
+T1 = 5 ms сorresponds to 37.3 Vac  
+T1 = 6 ms сorresponds to 19.4 Vac  
+T1 = 7 ms сorresponds to 6.5 Vac  
+![softstart110vac](https://cloud.githubusercontent.com/assets/13471441/23901455/fe413cf4-08c5-11e7-9545-19c9b6067bb0.PNG)  
+T1 = 2.05ms(75%) сorresponds to 93.9 Vac  
+![softstart110vac_75](https://cloud.githubusercontent.com/assets/13471441/23901454/fe1f1d72-08c5-11e7-8968-b1aa2dfde6b0.PNG)  
+T1 = 6.22(25%) сorresponds to 16.1 Vac  
+![softstart110vac_25](https://cloud.githubusercontent.com/assets/13471441/23901456/fe500d2e-08c5-11e7-974f-13950d061906.PNG)  
 
 Discretization of the time and quantization the voltage by level.  
 ![image1](https://cloud.githubusercontent.com/assets/13471441/23836976/5dd696fc-0789-11e7-9c84-095be95d0bcc.png)  
@@ -42,6 +54,10 @@ The **problem** is very short PLC cycle = 0.1ms, duty of PLC cycle near 40%. Big
 
 **Version 2**  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23848473/1ec55884-07e0-11e7-9763-2c05ac9f11dc.png)  
+You can change N from 70 down to 49 without any other changes in softstart.ld to adjust the minimum speed after deceleration.  
+T1 = 5 ms сorresponds to 37.3 Vac  (N = 50)  
+T1 = 6 ms сorresponds to 19.4 Vac  (N = 60)  
+T1 = 7 ms сorresponds to 6.5 Vac (N = 70)  
 ![image](https://cloud.githubusercontent.com/assets/13471441/23848341/7d9fe172-07df-11e7-94e7-66edda4115cc.png)  
 [softstart3.avi](https://drive.google.com/file/d/0BxPM0nxFWWU-eEt0VDBETXJDMWs/view?usp=sharing)  
 LD, asm, hex, Proteus8.4 [SOFTSTART2.ZIP](https://github.com/LDmicro/LDmicro/files/837950/SOFTSTART2.ZIP)  
@@ -53,3 +69,5 @@ PLC cycle = 0.4ms, N = 17, K = 7, CK = 6
 PLC cycle = 0.5ms, N = 14, K = 9, CK = 8  
 
 Any questions to LDmicro.GitHub@gmail.com.  
+
+***
