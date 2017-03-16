@@ -1,12 +1,12 @@
 Read before:  
 [Pull up resistor / Pull down resistor](http://www.resistorguide.com/pull-up-resistor_pull-down-resistor/)  
-[Pull-up Resistors](http://www.electronics-tutorials.ws/logic/pull-up-resistor.html)  
 
 Note: Not all microcontroller ports have a internal pull-up resistors. See datasheets of the controller.  
+![pull_up](https://cloud.githubusercontent.com/assets/13471441/23991380/c99b133a-0a41-11e7-9eb0-232323e2732a.JPG)  
 
 Port is an 8-bit bi-directional I/O port with internal pull-up resistors (selected for each pin separately).  
 ![image](https://cloud.githubusercontent.com/assets/13471441/21177191/bf915576-c1f2-11e6-805e-df66006c1281.png)  
-By default LDmicro enables pull-up resistors on all digital inputs X.  
+By default LDmicro enables pull-up resistors on all digital **inputs X** (if pull-up resistor present in pin circuit).  
 
 So when you need a button, you simply connect them to the microcontroller pins. Without any additional resistors, like here  
 ![image](https://cloud.githubusercontent.com/assets/13471441/21177324/5462475a-c1f3-11e6-9f91-02a4c657e06c.png)  
