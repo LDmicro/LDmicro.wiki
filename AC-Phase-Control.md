@@ -69,4 +69,6 @@ PLC cycle = 0.3ms, N = 23, K = 5, CK = 4
 PLC cycle = 0.4ms, N = 17, K = 7, CK = 6  
 PLC cycle = 0.5ms, N = 14, K = 9, CK = 8  
 
+You can increase acceleration (deceleration) time T0 by increase CK multiplier.  
+
 Any questions to LDmicro.GitHub@gmail.com.  
