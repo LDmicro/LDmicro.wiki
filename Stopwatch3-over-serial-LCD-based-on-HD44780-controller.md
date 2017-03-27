@@ -10,8 +10,9 @@ Angstrem An6866 - 16COM/40SEG LCD
 
 [LCD Simulator](http://www.dinceraydin.com/djlcdsim/djlcdsim.html)  
 
-This LCD is designed for LCD using Matrix Orbital Commands.  
-http://www.freewebs.com/x7jay7x/  
+This LCD is designed for LCD using Matrix Orbital Commands. https://www.matrixorbital.com/    
+http://www.freewebs.com/x7jay7x/ (Sorry, this page was not found.)  
+[Original x7jay7x files here.](https://drive.google.com/file/d/0BxPM0nxFWWU-al9ncXJmUW1ETEk/view?usp=sharing)  
 serial_lcd v2_2  
 ![serial_lcd v2_2](https://cloud.githubusercontent.com/assets/13471441/19726321/0123e61a-9b93-11e6-99e3-201e0ff83207.jpg)  
 Original HEX for PIC16F628 [LCDSERIAL628-v2_2.zip](https://github.com/LDmicro/LDmicro/files/552845/LCDSERIAL628-v2_2.zip)  
