@@ -2,6 +2,7 @@
 ![yfx_](https://cloud.githubusercontent.com/assets/13471441/24605920/83233140-1873-11e7-8a6a-4737ece81d2f.JPG)  
 ![yfx](https://cloud.githubusercontent.com/assets/13471441/24605284/e598f16e-1870-11e7-8102-d0806a6b1658.JPG)  
 [y=(1-0.25)*F(x)+0.25](http://yotx.ru/#!1/3_h/sH%401v7Rgzhf23/aP9gf2vfiCH8r%401vbG0eQHbOdvegB5Cds/2DfRINu7G1A2M8bu3AGI9bO7Dd/a39ja3NA8jO2S54b30HegDZOds/2CfRsBs7p4zH0y3G49blxe7%401v7G1uYBZOdsF/xPJJE39nahB5Cds/2DfRINu7Fzyng83WI8bl1e7O5v7W9sbR5Ads52wXvrF9ADyM7Z/sE%40iYbd2LrcYjxuHVwyHncudnb3t/Y3tjYPIDtnu%40C99Y2t7Ytd6AFk52z/YJ9Ew25sXW4xHrcOLhmPOxc7u/tb%40xtbmweQnbNdMAG%40sQfd2t0mwDd2dqEHkJ2z/YN9Eg27ATpgPO6AthiPoIPd/a39ja3NA8jO2S54Y20PsLG3u7m1u72xtrm1Cz2A7JztH%40yTaNgN0AHjcQe0xXgEHezub%401vbG0eQHbOdsEHkDPwxhbkYPP3738DAATv7e5CDyA7Z/sH%40yQadmMLhmA8HjAeD3b3t/Y3tjYPIDtnu%40B/IHxjDwwAbu/sQg8gO2f7B/skGnZj52yH8bizdcB43Nnd39rf2No8gOyc7YJ///439sAA4PYOFADchW7tH%40yTaNiNnbMdxuPO1gHjcWd3f2sfAw==)  
-![yfx025_](https://cloud.githubusercontent.com/assets/13471441/24605919/8309a45a-1873-11e7-8730-a3a828e32a7e.JPG)  
-![yfx025](https://cloud.githubusercontent.com/assets/13471441/24605283/e57d6278-1870-11e7-9b3e-6ed67f2c4b50.JPG)  
+![yfx025_](https://cloud.githubusercontent.com/assets/13471441/24606778/7e74cfd8-1877-11e7-89a2-c5df0ef6aa39.JPG)  
+![yfx025](https://cloud.githubusercontent.com/assets/13471441/24606779/7e8f9fac-1877-11e7-8f6f-b791890bc289.JPG)  
+
 
