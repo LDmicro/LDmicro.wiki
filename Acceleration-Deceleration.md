@@ -1,5 +1,7 @@
-![yfx](https://cloud.githubusercontent.com/assets/13471441/24605284/e598f16e-1870-11e7-8102-d0806a6b1658.JPG)  
 [y=F(x)](http://yotx.ru/#!1/3_h/sH%401v7Rgzhf23/aP9gf2vfiCH8r%403v7R/sk2jYja0dGONxawfGeNzage3ub%403vre/sH%40yTaNiNnVPG4%40kW43Hr8mJ3f2v/n0gib%40zt7h/sk2jYjZ1TxuPpFuNx6/Jid39rf2/9Yv9gn0TDbmxdbjEetw4uGY87Fzu7%401v7e%40sbW9sXu/sH%40yQadmPrcovxuHVwyXjcudjZ3d/a31hb39vc2t3eWNvc2t0/2CfRsBugA8bjDmiL8Qg62N3f2ifAN7agG2ubW7t7u/sH%40yQadgN0wHjcAW0xHkEHu/tb%4079//xt7YABwewcKAO5Ct/YP9kk07MbO2Q7jcWfrgPG4s7u/tf8PhG/sgQHA7Z3d/YN9Eg27sXO2w3jc2TpgPO7s7m/t//79bwCA4D0oALi7vQM9gJztH%40yTaNiNLRiC8XjAeDzY3d/aBwU=)  
-![yfx025](https://cloud.githubusercontent.com/assets/13471441/24605283/e57d6278-1870-11e7-9b3e-6ed67f2c4b50.JPG)  
+![yfx_](https://cloud.githubusercontent.com/assets/13471441/24605920/83233140-1873-11e7-8a6a-4737ece81d2f.JPG)  
+![yfx](https://cloud.githubusercontent.com/assets/13471441/24605284/e598f16e-1870-11e7-8102-d0806a6b1658.JPG)  
 [y=(1-0.25)*F(x)+0.25](http://yotx.ru/#!1/3_h/sH%401v7Rgzhf23/aP9gf2vfiCH8r%401vbG0eQHbOdvegB5Cds/2DfRINu7G1A2M8bu3AGI9bO7Dd/a39ja3NA8jO2S54b30HegDZOds/2CfRsBs7p4zH0y3G49blxe7%401v7G1uYBZOdsF/xPJJE39nahB5Cds/2DfRINu7Fzyng83WI8bl1e7O5v7W9sbR5Ads52wXvrF9ADyM7Z/sE%40iYbd2LrcYjxuHVwyHncudnb3t/Y3tjYPIDtnu%40C99Y2t7Ytd6AFk52z/YJ9Ew25sXW4xHrcOLhmPOxc7u/tb%40xtbmweQnbNdMAG%40sQfd2t0mwDd2dqEHkJ2z/YN9Eg27ATpgPO6AthiPoIPd/a39ja3NA8jO2S54Y20PsLG3u7m1u72xtrm1Cz2A7JztH%40yTaNgN0AHjcQe0xXgEHezub%401vbG0eQHbOdsEHkDPwxhbkYPP3738DAATv7e5CDyA7Z/sH%40yQadmMLhmA8HjAeD3b3t/Y3tjYPIDtnu%40B/IHxjDwwAbu/sQg8gO2f7B/skGnZj52yH8bizdcB43Nnd39rf2No8gOyc7YJ///439sAA4PYOFADchW7tH%40yTaNiNnbMdxuPO1gHjcWd3f2sfAw==)  
+![yfx025_](https://cloud.githubusercontent.com/assets/13471441/24605919/8309a45a-1873-11e7-8730-a3a828e32a7e.JPG)  
+![yfx025](https://cloud.githubusercontent.com/assets/13471441/24605283/e57d6278-1870-11e7-9b3e-6ed67f2c4b50.JPG)  
 
