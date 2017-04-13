@@ -10,6 +10,7 @@ You can increase period of sine wave twice by replacing the SHORT CIRCUIT  to  t
 
 Asm, hex, Proteus7 and others files in zip.  
 [pwm_Atmega2560.zip](https://github.com/LDmicro/LDmicro/files/575376/pwm_Atmega2560.zip)  
+Updated for LDmicro v4.1.8 [pwm_Atmega2560.zip](https://drive.google.com/file/d/0BxPM0nxFWWU-SWN1YXhXcWgyX2M/view?usp=sharing)  
 
 **Addition 1. Three phase sine wave based on the hardware PWM Timer1 ATmega32U4.**  
 Use SW1 XFx2 as sinus wave frequency multiplier x 2.  
