@@ -13,5 +13,7 @@ When you power on the schema, you get the output signal Yvar 10 Hz (100 ms).
 When you press the Xplus button 5 times, you get the output signal Yvar 5 Hz (200 ms).  
 ![image](https://cloud.githubusercontent.com/assets/13471441/25040965/5072d7be-2115-11e7-8bdd-5161cb2aacd9.png)  
 When you press the Xminus button 5 times, you get the initial output signal Yvar 10 Hz (100 ms).  
+LD, asm, hex, Proteus in [time2counter.zip](https://drive.google.com/file/d/0BxPM0nxFWWU-bHB1U2g1cjdQd1E/view?usp=sharing)  
+
 
 Any questions to LDmicro.GitHub@gmail.com.  
