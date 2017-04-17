@@ -18,6 +18,7 @@ and you can not change the timer period during the HEX program execution time.
 Variant №3 uses a variable and variant №4 uses a counter to generate time interval and allow change it value during runtime. You may change the period (frequency) or duty of the signal.  
 You can use the **CTU, CTD, CTC, CTR** counters or general variable of LDmicro to generate time intervals of variable length. But you must calculate proper counter value, depending on PLC Cycle Time. If you change the PLC Cycle Time, you should recalculate the counter value based on PLC Cycle Time.  
 
+In this example we change the period(frequency) of signal.  
 The **TIME to COUNTER converter** calculate period value used as Timers and save it in variable to use it in Counters.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/25042320/cf5c0f5a-211f-11e7-9de6-8253e2f0c718.png)  
 
