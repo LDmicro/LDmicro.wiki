@@ -10,11 +10,12 @@ Period is 100 ms, HI level is 10 ms.
 ![image](https://cloud.githubusercontent.com/assets/13471441/25097488/71988bc4-23ad-11e7-8725-9b7575c2be6f.png)  
 Y1- yellow, Y2-blue, Y3-magenta, Y4-green.
 ![image](https://cloud.githubusercontent.com/assets/13471441/25097438/365e7c9e-23ad-11e7-8640-7b4d78e879a3.png)  
+![times.zip](https://drive.google.com/file/d/0BxPM0nxFWWU-emZaVzQ4Tkt4RG8/view?usp=sharing)  
 
 The problem is that the **TON, TOF, RTO, TCY** timers has constant timer period, calculated in compile time of LD 
 and you can not change the timer period during the HEX program execution time.  
 
-Variant №3 uses a variable and variant №4 uses a counter to generate time interval and allow change it value during runtime.  
+Variant №3 uses a variable and variant №4 uses a counter to generate time interval and allow change it value during runtime. You may change the period (frequency) or duty of the signal.  
 You can use the **CTU, CTD, CTC, CTR** counters or general variable of LDmicro to generate time intervals of variable length. But you must calculate proper counter value, depending on PLC Cycle Time. If you change the PLC Cycle Time, you should recalculate the counter value based on PLC Cycle Time.  
 
 The **TIME to COUNTER converter** calculate period value used as Timers and save it in variable to use it in Counters.  
