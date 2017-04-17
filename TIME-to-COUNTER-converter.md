@@ -10,7 +10,7 @@ Period is 100 ms, HI level is 10 ms.
 ![image](https://cloud.githubusercontent.com/assets/13471441/25097488/71988bc4-23ad-11e7-8725-9b7575c2be6f.png)  
 Y1- yellow, Y2-blue, Y3-magenta, Y4-green.
 ![image](https://cloud.githubusercontent.com/assets/13471441/25097438/365e7c9e-23ad-11e7-8640-7b4d78e879a3.png)  
-![times.zip](https://drive.google.com/file/d/0BxPM0nxFWWU-emZaVzQ4Tkt4RG8/view?usp=sharing)  
+[times.zip](https://drive.google.com/file/d/0BxPM0nxFWWU-emZaVzQ4Tkt4RG8/view?usp=sharing)  
 
 The problem is that the **TON, TOF, RTO, TCY** timers has constant timer period, calculated in compile time of LD 
 and you can not change the timer period during the HEX program execution time.  
