@@ -12,6 +12,7 @@ You can un-choose color and try again a color, or revert an original color.
 When you create your own color scheme, you can export(save to xxx.reg file) it from the Windows registry key name  
 [My Computer\HKEY_CURRENT_USER\Software\LDMicro]
 ![image](https://cloud.githubusercontent.com/assets/13471441/25805211/92625d52-3407-11e7-84c7-4ba4ff1cfd34.png)  
+![save_reg](https://cloud.githubusercontent.com/assets/13471441/26027342/37d1918e-3815-11e7-9023-45a44ad9cfe1.JPG)  
 You can send reg file to LDmicro.GitHub@gmail.com to include to the LDmicro predefined color schemes.  
 ![image](https://cloud.githubusercontent.com/assets/13471441/25805419/392143e2-3408-11e7-971f-5e62ad272a09.png)  
 
