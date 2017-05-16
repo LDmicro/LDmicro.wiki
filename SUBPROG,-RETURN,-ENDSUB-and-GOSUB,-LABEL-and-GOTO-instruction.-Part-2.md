@@ -9,5 +9,5 @@ The SUBPROG H2 is called, the SUBPROG H1, SUBPROG H3 are marked as unpowered.
 
 ![image](https://cloud.githubusercontent.com/assets/13471441/26030102/546b05f0-3851-11e7-9d0e-c83eccacd272.png)  
 
-Any questions to LDmicro.GitHub@gmail.com.  
+Any questions to LDmicro.GitHub@gmail.com  
 
