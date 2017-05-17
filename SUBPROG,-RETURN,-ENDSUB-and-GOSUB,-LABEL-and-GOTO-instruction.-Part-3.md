@@ -4,9 +4,11 @@ The subprog.ld is SWITCH-CASE realization of the
 [Implementing finite state machines in embedded systems](http://www.embedded.com/design/prototyping-and-development/4442212/Implementing-finite-state-machines-in-embedded-systems)  
 in LDmicro  
 ![subprog_ld](https://cloud.githubusercontent.com/assets/13471441/26132007/04553dd6-3aa6-11e7-9399-0db1ed51cf03.JPG)  
-AVR Studio  
+AVR Studio project based on Atmel AVR Assembler (+ Debug platform: Proteus VSM Viewer)  
+![image](https://cloud.githubusercontent.com/assets/13471441/26142179/1aad6ada-3ae8-11e7-9bee-85b4ab0b4852.png)  
+AVR Studio project based on AVR GCC  
 ![subprog_avr_studio](https://cloud.githubusercontent.com/assets/13471441/26132008/0455ed62-3aa6-11e7-99d2-2ab7d8b11174.JPG)  
-CodeVisionAVR  
+CodeVisionAVR project (C code explained to ASM and compiled the Atmel AVR Assembler)  
 ![subprog_codevisionavr](https://cloud.githubusercontent.com/assets/13471441/26132006/04540a42-3aa6-11e7-9ba5-0d99c3ff1d7c.JPG)  
 All three hex's are works well in Proteus.  
 LDmicro subprog.hex is largest, CodeVisionAVR subprog.hex is smallest, AVR Studio subprog.hex has middle size.  
