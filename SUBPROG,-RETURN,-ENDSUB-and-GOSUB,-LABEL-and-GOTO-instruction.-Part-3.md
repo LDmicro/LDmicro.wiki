@@ -1,3 +1,8 @@
+The subprog.ld is SWITCH-CASE realization of the  
+[Finite-state machine](https://en.wikipedia.org/wiki/Finite-state_machine)  
+[Application Design Patterns: State Machines](http://www.ni.com/white-paper/3024/en/)  
+[Implementing finite state machines in embedded systems](http://www.embedded.com/design/prototyping-and-development/4442212/Implementing-finite-state-machines-in-embedded-systems)  
+in LDmicro  
 ![subprog_ld](https://cloud.githubusercontent.com/assets/13471441/26132007/04553dd6-3aa6-11e7-9399-0db1ed51cf03.JPG)  
 AVR Studio  
 ![subprog_avr_studio](https://cloud.githubusercontent.com/assets/13471441/26132008/0455ed62-3aa6-11e7-99d2-2ab7d8b11174.JPG)  
