@@ -26,3 +26,5 @@
 WDT & [SLEEP example](https://github.com/LDmicro/LDmicro/wiki/SLEEP-example)  
 WDT & [PIC Configuration Bits](https://github.com/LDmicro/LDmicro/wiki/PIC-Configuration-Bits)  
 [PIC Configuration Bits (part 2)](https://github.com/LDmicro/LDmicro/wiki/PIC-Configuration-Bits-(part-2))  
+[How to count the resets сaused by WDT?](https://github.com/LDmicro/LDmicro/wiki/How-to-count-the-resets-%D1%81aused-by-WDT) (Atmel AVR)  
+
