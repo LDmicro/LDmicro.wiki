@@ -37,8 +37,9 @@ You must provide an I/O pin mapping for your Arduino board in generated ladder.h
 ![image](https://user-images.githubusercontent.com/13471441/26977530-e5dd1afc-4d30-11e7-9955-255b1cbaa0d7.png)  
 then "Verifi/Compile",  
 then "Upload".  
-**2. 1.** Also you can use external programmer from the paragraph **1. 2.**  
+**2. 2.** Also you can use external programmer from the paragraph **1. 2.**  
  via Arduino IDE menu **Sketch->Upload Using Programrer**.  
+**2. 3.** [Debug Arduino with Proteus](http://www.thinkcreate.org/index.php/debug-arduino-with-proteus)  
 
 The choice is yours.  
 Any questions to LDmicro.GitHub@gmail.com  
