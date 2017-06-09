@@ -4,8 +4,8 @@ LDmicro provide **two ways** for Arduino boards users:
  external programmer **burn** HEX file to the Arduino board.  
  See [HOW TO: Using LDmicro and Arduino board without an Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Using-LDmicro-and-Arduino-board-without-an-Arduino-software)  
 2. User **develop** ladder logic diagramm (LD file),  
- LDmicro **generate** Arduino Sketch(INO,CPP,H files),  
- Arduino IDE **"Verifi/Compile"** Sketch(INO,CPP,H files) to Sketch.INO.HEX file,  
+ LDmicro **generate** Arduino Sketch( INO,CPP,H files),  
+ Arduino IDE **"Verifi/Compile"** Sketch( INO,CPP,H files) to Sketch.INO.HEX file,  
  Arduino IDE **"Upload"** Sketch.INO.HEX file to the Arduino board using bootloader,  
  **OR** Arduino IDE **"Upload Using Programrer"** Sketch.INO.HEX file to the Arduino board using an external programmer.  
  See [HOW TO: Integrate LDmicro and Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-Arduino-software)  
@@ -30,7 +30,7 @@ For "Arduino UNO" board you should select "Atmel AVR ATmega328 28-PDIP" in LDmic
 **1.2.x.** Propose your AVR burn programmer.  
 
 
-**2. 1.** LDmicro can generate Arduino Sketch(INO,CPP,H files).  
+**2. 1.** LDmicro can generate Arduino Sketch( INO,CPP,H files).  
 ![image](https://user-images.githubusercontent.com/13471441/26977118-649a3a34-4d2f-11e7-8681-3e008d51c280.png)  
 The generated Arduino Sketch will be the same for all Arduino boards.  
 You must provide an I/O pin mapping for your Arduino board in generated ladder.h,  
