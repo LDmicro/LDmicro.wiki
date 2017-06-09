@@ -1,4 +1,35 @@
-LDmicro provide two ways for Arduino users.  
+LDmicro provide **two ways** for Arduino boards users:  
+1. User **develop** ladder logic diagramm (LD file),  
+ LDmicro **"Compile"** LD to HEX file,  
+ external programmer **burn** HEX file to the Arduino board.  
+ See [HOW TO: Using LDmicro and Arduino board without an Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Using-LDmicro-and-Arduino-board-without-an-Arduino-software)  
+2. LDmicro **generate** Arduino Sketch(INO,CPP,H files),  
+ Arduino IDE **"Verifi/Compile"** Sketch(INO,CPP,H files) to Sketch.INO.HEX file,  
+ Arduino IDE **"Upload"** Sketch.INO.HEX file to the Arduino board using bootloader,  
+ **OR** Arduino IDE **"Upload Using Programrer"** Sketch.INO.HEX file to the Arduino board using an external programmer.  
+ See [HOW TO: Integrate LDmicro and Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-Arduino-software)  
 
-1) LDmicro an geneate HEX file directly for proper processor.  
-![image](https://user-images.githubusercontent.com/13471441/26941339-d6972466-4c86-11e7-80ed-c7b1fb55560e.png)  
+For example:  
+**1. 1.** LDmicro can generate a HEX file directly for many Arduino boards.  
+![ldmicro_arduino](https://user-images.githubusercontent.com/13471441/26970497-47a6699c-4d12-11e7-8cb9-210455913527.JPG)  
+You should select proper processor in LDmicro.  
+For "Arduino UNO" board you should select "Atmel AVR ATmega328 28-PDIP" in LDmicro.  
+![image](https://user-images.githubusercontent.com/13471441/26941339-d6972466-4c86-11e7-80ed-c7b1fb55560e.png) 
+![image](https://user-images.githubusercontent.com/13471441/26972045-91cf015e-4d18-11e7-9f08-49141f436624.png)  
+
+**1. 2.** Burning HEX to the Arduino board with an external programmer. Like:  
+**1.2.1.** AVRDUDE - AVR Downloader/UploaDEr  
+[Avrdude Summary](http://savannah.nongnu.org/projects/avrdude)  
+[Avrdude Homepage](http://www.nongnu.org/avrdude)  
+[Avrdude GUI](https://sourceforge.net/projects/avrdude-gui)  
+https://www.arduino.cc/en/Hacking/ParallelProgrammer  
+**1.2.2.**  
+**1.2.3.** Propose your AVR burn programmer.  
+
+
+
+
+
+
+
+
