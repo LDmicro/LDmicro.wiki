@@ -22,8 +22,9 @@ For "Arduino UNO" board you should select "Atmel AVR ATmega328 28-PDIP" in LDmic
 **1.2.1.** Console utility AVRDUDE - AVR Downloader/UploaDEr  
 [Avrdude Summary](http://savannah.nongnu.org/projects/avrdude)  
 [Avrdude Homepage](http://www.nongnu.org/avrdude)  
-https://www.arduino.cc/en/Hacking/ParallelProgrammer  
-**1.2.2.** You can see a lot of external programmers in AVR Studio menu Tools->Program AVR->Connect...  
+[Parallel Port Programmer](https://www.arduino.cc/en/Hacking/ParallelProgrammer)  
+**1.2.2.** You can see a lot of external programmers in AVR Studio  
+ menu Tools->Program AVR->Connect...  
 ![image](https://user-images.githubusercontent.com/13471441/26976570-060d2000-4d2d-11e7-89ef-3d5d1f0d397c.png)  
 ![image](https://user-images.githubusercontent.com/13471441/26976836-51ab80e6-4d2e-11e7-82eb-ad9562f040a7.png)  
 **1.2.x.** Propose your AVR burn programmer.  
@@ -31,13 +32,15 @@ https://www.arduino.cc/en/Hacking/ParallelProgrammer
 
 **2. 1.** LDmicro can generate Arduino Sketch(INO,CPP,H files).  
 ![image](https://user-images.githubusercontent.com/13471441/26977118-649a3a34-4d2f-11e7-8681-3e008d51c280.png)  
-Arduino Sketch will same for all Arduino boards.  
-You must provide the I/O pin mapping for your Arduino board in ladder.h,  
+The generated Arduino Sketch will be the same for all Arduino boards.  
+You must provide an I/O pin mapping for your Arduino board in generated ladder.h,  
 ![image](https://user-images.githubusercontent.com/13471441/26977530-e5dd1afc-4d30-11e7-9955-255b1cbaa0d7.png)  
 then "Verifi/Compile",  
-then "Upload".
-**2. 1.** Also you can use external programmer from the paragraph **1. 2.**
+then "Upload".  
+**2. 1.** Also you can use external programmer from the paragraph **1. 2.** 
+ via Arduino IDE menu **Sketch->Upload Using Programrer**.  
 
+The choice is yours.  
 Any questions to LDmicro.GitHub@gmail.com  
 
 
