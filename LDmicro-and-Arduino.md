@@ -13,7 +13,7 @@ LDmicro provide **two ways** for Arduino boards users:
 For example:  
 **1. 1.** LDmicro can generate a HEX file directly for many Arduino boards.  
 ![ldmicro_arduino](https://user-images.githubusercontent.com/13471441/26970497-47a6699c-4d12-11e7-8cb9-210455913527.JPG)  
-You should select proper processor in LDmicro.  
+You should select proper processor in LDmicro. See [Compare Arduino board specs](https://www.arduino.cc/en/Products/Compare)  
 For "Arduino UNO" board you should select "Atmel AVR ATmega328 28-PDIP" in LDmicro.  
 ![image](https://user-images.githubusercontent.com/13471441/26941339-d6972466-4c86-11e7-80ed-c7b1fb55560e.png) 
 ![image](https://user-images.githubusercontent.com/13471441/26972045-91cf015e-4d18-11e7-9f08-49141f436624.png)  
