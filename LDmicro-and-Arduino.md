@@ -29,9 +29,15 @@ https://www.arduino.cc/en/Hacking/ParallelProgrammer
 **1.2.x.** Propose your AVR burn programmer.  
 
 
+**2. 1.** LDmicro can generate Arduino Sketch(INO,CPP,H files).  
+![image](https://user-images.githubusercontent.com/13471441/26977118-649a3a34-4d2f-11e7-8681-3e008d51c280.png)  
+Arduino Sketch will same for all Arduino boards.  
+You must provide the I/O pin mapping for your Arduino board in ladder.h,  
+![image](https://user-images.githubusercontent.com/13471441/26977530-e5dd1afc-4d30-11e7-9955-255b1cbaa0d7.png)  
+then "Verifi/Compile",  
+then "Upload".
+**2. 1.** Also you can use external programmer from the paragraph **1. 2.**
 
-
-
-
+Any questions to LDmicro.GitHub@gmail.com  
 
 
