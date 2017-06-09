@@ -1,6 +1,7 @@
 [HOW TO: The AND, OR, XOR logic operations on CONTACTs inputs](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-The-AND,-OR,-XOR-logic-operations-on-CONTACTs-inputs)  
 [HOW TO: LDmicro generate time intervals and output signals frequencies](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-LDmicro-generate-time-intervals-and-output-signals-frequencies)  
 
+[LDmicro and Arduino](https://github.com/LDmicro/LDmicro/wiki/LDmicro-and-Arduino)  
 [HOW TO: Using LDmicro and Arduino board without an Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Using-LDmicro-and-Arduino-board-without-an-Arduino-software)  
 [HOW TO: Integrate LDmicro and Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-Arduino-software)  
 
