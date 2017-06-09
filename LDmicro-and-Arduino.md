@@ -3,7 +3,8 @@ LDmicro provide **two ways** for Arduino boards users:
  LDmicro **"Compile"** LD to HEX file,  
  external programmer **burn** HEX file to the Arduino board.  
  See [HOW TO: Using LDmicro and Arduino board without an Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Using-LDmicro-and-Arduino-board-without-an-Arduino-software)  
-2. LDmicro **generate** Arduino Sketch(INO,CPP,H files),  
+2. User **develop** ladder logic diagramm (LD file),  
+ LDmicro **generate** Arduino Sketch(INO,CPP,H files),  
  Arduino IDE **"Verifi/Compile"** Sketch(INO,CPP,H files) to Sketch.INO.HEX file,  
  Arduino IDE **"Upload"** Sketch.INO.HEX file to the Arduino board using bootloader,  
  **OR** Arduino IDE **"Upload Using Programrer"** Sketch.INO.HEX file to the Arduino board using an external programmer.  
@@ -18,13 +19,14 @@ For "Arduino UNO" board you should select "Atmel AVR ATmega328 28-PDIP" in LDmic
 ![image](https://user-images.githubusercontent.com/13471441/26972045-91cf015e-4d18-11e7-9f08-49141f436624.png)  
 
 **1. 2.** Burning HEX to the Arduino board with an external programmer. Like:  
-**1.2.1.** AVRDUDE - AVR Downloader/UploaDEr  
+**1.2.1.** Console utility AVRDUDE - AVR Downloader/UploaDEr  
 [Avrdude Summary](http://savannah.nongnu.org/projects/avrdude)  
 [Avrdude Homepage](http://www.nongnu.org/avrdude)  
-[Avrdude GUI](https://sourceforge.net/projects/avrdude-gui)  
 https://www.arduino.cc/en/Hacking/ParallelProgrammer  
-**1.2.2.**  
-**1.2.3.** Propose your AVR burn programmer.  
+**1.2.2.** You can see a lot of external programmers in AVR Studio menu Tools->Program AVR->Connect...  
+![image](https://user-images.githubusercontent.com/13471441/26976570-060d2000-4d2d-11e7-89ef-3d5d1f0d397c.png)  
+![image](https://user-images.githubusercontent.com/13471441/26976836-51ab80e6-4d2e-11e7-82eb-ad9562f040a7.png)  
+**1.2.x.** Propose your AVR burn programmer.  
 
 
 
