@@ -7,6 +7,11 @@
 
 [HOW TO: Integrate LDmicro and AVR Studio or PIC MPLAB software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-AVR-Studio-or-PIC-MPLAB-software)  
 
+[LDmicro and HI-TECH C for PIC](https://github.com/LDmicro/LDmicro/wiki/LDmicro-and-HI-TECH-C-for-PIC)  
+[LDmicro and CCS C for PIC](https://github.com/LDmicro/LDmicro/wiki/LDmicro-and-CCS-C-for-PIC)  
+[LDmicro and AVR GCC, Atmel AVR Toolchain, WinAVR C](https://github.com/LDmicro/LDmicro/wiki/LDmicro-and--AVR-GCC,-Atmel-AVR-Toolchain,-WinAVR-C)  
+[LDmicro and CodeVisionAVR C](https://github.com/LDmicro/LDmicro/wiki/LDmicro-and-CodeVisionAVR-C)  
+
 [HOW TO: Soft start and smooth stop of LED with software PWM](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Soft-start-and-smooth-stop-of-LED-with-software-PWM)  
 [HOW TO: Soft start and smooth stop of LED with hardware PWM](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Soft-start-and-smooth-stop-of-LED-with-hardware-PWM)  
 [HOW TO: Two three phase sine wave based on the hardware PWM](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Two-three-phase-sine-wave-based-on-the-hardware-PWM)  
