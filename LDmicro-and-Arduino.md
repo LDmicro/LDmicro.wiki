@@ -44,6 +44,8 @@ then "Upload" thru bootloader.
  via Arduino IDE menu **Sketch->Upload Using Programrer**.  
 **2. 3.** [Debug Arduino with Proteus](http://www.thinkcreate.org/index.php/debug-arduino-with-proteus)  
 
+IMHO, First way more simple, second way more complicated, but more flexible and universal.  
+
 The choice is yours.  
 Any questions to LDmicro.GitHub@gmail.com  
 
