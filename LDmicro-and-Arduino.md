@@ -7,7 +7,7 @@ LDmicro provide **two ways** for Arduino boards users:
  LDmicro **generate** Arduino Sketch( INO,CPP,H files),  
  Arduino IDE **"Verifi/Compile"** Sketch( INO,CPP,H files) to Sketch.INO.HEX file,  
  Arduino IDE **"Upload"** Sketch.INO.HEX file to the Arduino board using bootloader,  
- **OR** Arduino IDE **"Upload Using Programrer"** Sketch.INO.HEX file to the Arduino board using an external programmer.  
+ **OR** Arduino IDE **"Upload Using Programrer"** Sketch.INO.HEX file to the Arduino board using an external programmer or Arduino bootloader.  
  See [HOW TO: Integrate LDmicro and Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-Arduino-software)  
 
 For example:  
