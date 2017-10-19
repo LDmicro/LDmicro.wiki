@@ -11,6 +11,7 @@ LDmicro provide **two ways** for Arduino boards users:
  See [HOW TO: Integrate LDmicro and Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-Arduino-software)  
 
 For example:  
+**First way.**  
 **1. 1.** LDmicro can generate a HEX file directly for many Arduino boards.  
 ![ldmicro_arduino](https://user-images.githubusercontent.com/13471441/26970497-47a6699c-4d12-11e7-8cb9-210455913527.JPG)  
 You should select proper processor in LDmicro. See [Compare Arduino board specs](https://www.arduino.cc/en/Products/Compare)  
@@ -27,16 +28,18 @@ For "Arduino UNO" board you should select "Atmel AVR ATmega328 28-PDIP" in LDmic
  menu Tools->Program AVR->Connect...  
 ![image](https://user-images.githubusercontent.com/13471441/26976570-060d2000-4d2d-11e7-89ef-3d5d1f0d397c.png)  
 ![image](https://user-images.githubusercontent.com/13471441/26976836-51ab80e6-4d2e-11e7-82eb-ad9562f040a7.png)  
-**1.2.x.** Propose your AVR burn programmer.  
+**1.2.x.** Please propose your AVR burn programmer.  
+  
 
-
+  
+**Second way.**  
 **2. 1.** LDmicro can generate Arduino Sketch( INO,CPP,H files).  
 ![image](https://user-images.githubusercontent.com/13471441/26977118-649a3a34-4d2f-11e7-8681-3e008d51c280.png)  
 The generated Arduino Sketch will be the same for all Arduino boards.  
 You must provide an I/O pin mapping for your Arduino board in generated ladder.h,  
 ![image](https://user-images.githubusercontent.com/13471441/26977530-e5dd1afc-4d30-11e7-9955-255b1cbaa0d7.png)  
 then "Verifi/Compile",  
-then "Upload".  
+then "Upload" thru bootloader.  
 **2. 2.** Also you can use external programmer from the paragraph **1. 2.**  
  via Arduino IDE menu **Sketch->Upload Using Programrer**.  
 **2. 3.** [Debug Arduino with Proteus](http://www.thinkcreate.org/index.php/debug-arduino-with-proteus)  
