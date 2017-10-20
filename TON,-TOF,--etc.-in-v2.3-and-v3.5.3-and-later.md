@@ -5,8 +5,11 @@
 TON, TOF timers in LDmicro v2.3 are shorter than those specified in the LD file.  
 **1 ms** instead **2 ms**  in LDmicro v2.3 !!!  
 ![ton_x3_v23](https://user-images.githubusercontent.com/13471441/31823130-b9cfc2e8-b5b3-11e7-911a-2bf12ee24a80.JPG)  
-**2 ms** as expected in LDmicro v3.5.3 !!!  
+**2 ms** TON as expected in LDmicro v3.5.3 !!!  
 ![ton_x3_v353](https://user-images.githubusercontent.com/13471441/31823256-32b2e3ac-b5b4-11e7-9871-f0699dc73425.JPG)  
+
+**2 ms** TOF as expected in LDmicro v3.5.3 !!!  
+![default](https://user-images.githubusercontent.com/13471441/31828289-7b309d14-b5c2-11e7-8a0d-a8c0f0791086.png)  
 
 **v3.5.3 PRO**  
 When we make delays based on TON, TOF, RTO and when delays follow one after another (sequential on or off) (sequential rising or falling), we get the correct time delays. See Y0->Y1-Y2 on upper picture.  
