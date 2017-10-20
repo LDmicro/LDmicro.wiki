@@ -1,0 +1,1 @@
+**Attention!** TON, TOF, RTO timers in LDmicro v2.3 are shorter than those specified in the LD file. They shorter at one PLC cycle time.
