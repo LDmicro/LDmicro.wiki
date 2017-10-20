@@ -32,4 +32,14 @@ Y0 period T = RTO 4ms + PLC cycle time 1ms = 4ms + 1ms= 5ms,
 Y1 frequency F = 1 / T = 1 / 5 ms = 200 Hz  
 ![default](https://user-images.githubusercontent.com/13471441/31826765-9bfb42fa-b5be-11e7-9037-e7420c3273ff.png)  
 
+**TON**  
+
+Y0 - output of the T0 TON 4 ms timer  
+Y1 - the moment of time where output of TON timer rising  
+Y_0 - is inverse to Y0 (wiil be inverted in next PLC cycle) and is shifted by one PLC cycle time  
+Y_0 - input of the T0 TON 4 ms timer  
+Y2 - shows the ticks of the TON timer  
+
+
+**TOF**  
 
