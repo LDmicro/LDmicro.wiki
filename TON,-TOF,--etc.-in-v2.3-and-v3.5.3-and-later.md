@@ -1,6 +1,7 @@
 **Attention!** TON, TOF, RTO timers in LDmicro v2.3 are **shorter** than those specified in the LD file. They **shorter** at one PLC cycle time.
 
 [ton_x3.txt](https://github.com/LDmicro/LDmicro/files/1401931/ton_x3.txt)  
+**TON**  
 ![default](https://user-images.githubusercontent.com/13471441/31821390-a5541e32-b5ad-11e7-8b16-5af2ed48388f.png)  
 TON, TOF timers in LDmicro v2.3 are shorter than those specified in the LD file.  
 **1 ms** instead **2 ms**  in LDmicro v2.3 !!!  
@@ -8,11 +9,18 @@ TON, TOF timers in LDmicro v2.3 are shorter than those specified in the LD file.
 **2 ms** TON as expected in LDmicro v3.5.3 !!!  
 ![ton_x3_v353](https://user-images.githubusercontent.com/13471441/31823256-32b2e3ac-b5b4-11e7-9871-f0699dc73425.JPG)  
 
+**TOF**  
+![default](https://user-images.githubusercontent.com/13471441/31841240-448a2aa8-b5f1-11e7-8171-f0840c63a475.png)  
 **2 ms** TOF as expected in LDmicro v3.5.3 !!!  
 ![default](https://user-images.githubusercontent.com/13471441/31828289-7b309d14-b5c2-11e7-8a0d-a8c0f0791086.png)  
 
+**RTO**  
+![default](https://user-images.githubusercontent.com/13471441/31840991-4aa44082-b5f0-11e7-805f-28aa23299fdb.png)  
+**2 ms** RTO as expected in LDmicro v3.5.3 !!!  
+![default](https://user-images.githubusercontent.com/13471441/31842255-e68bb688-b5f5-11e7-8b05-7c35ea4eaa51.png)  
+
 **v3.5.3 PRO**  
-When we make delays based on TON, TOF, RTO and when delays follow one after another (sequential on or off) (sequential rising or falling), we get the correct time delays. See Y0->Y1-Y2 on upper picture.  
+When we make delays based on TON, TOF, RTO and when delays follow one after another (sequential on or off) (sequential rising or falling), we get the correct time delays. See sequences Y0->Y1-Y2 on upper picture.  
 
 **v3.5.3 CONTRA**  
 When we use TON, TOF, RTO to generate cyclic signals and use sefl-reset we should take into consideration sefl-reset cycle.
