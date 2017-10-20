@@ -12,3 +12,11 @@ TON, TOF timers in LDmicro v2.3 are shorter than those specified in the LD file.
 When we make delays based on TON, TOF, RTO and when delays follow one after another (sequential on or off) (sequential rising or falling), we get the correct time delays. See Y0->Y1-Y2 on upper picture.  
 
 **v3.5.3 CONTRA**  
+When we use TON, TOF, RTO to generate cyclic signals and use sefl-reset we should take into consideration sefl-reset cycle.
+
+![default](https://user-images.githubusercontent.com/13471441/31826085-c71ebcfc-b5bc-11e7-966f-e4f70e236112.png)  
+Y0 period T = RTO 4ms + PLC cycle time 1ms = 4ms + 1ms= 5ms,  
+Y1 frequency F = 1 / T = 1 / 5 ms = 200 Hz  
+![default](https://user-images.githubusercontent.com/13471441/31826765-9bfb42fa-b5be-11e7-9037-e7420c3273ff.png)  
+
+
