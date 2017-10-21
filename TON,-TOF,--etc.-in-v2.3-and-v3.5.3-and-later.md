@@ -33,7 +33,8 @@ Y1 frequency F = 1 / T = 1 / 5 ms = 200 Hz
 ![default](https://user-images.githubusercontent.com/13471441/31826765-9bfb42fa-b5be-11e7-9037-e7420c3273ff.png)  
 
 **TON**  
-
+![ton_cycle_ld](https://user-images.githubusercontent.com/13471441/31846347-2c6d8e52-b613-11e7-8f27-3a621039d024.JPG)  
+![ton_cycle_v353](https://user-images.githubusercontent.com/13471441/31846346-2c4ba15c-b613-11e7-900d-170b7f78c60b.JPG)  
 Y0 - output of the T0 TON 4 ms timer  
 Y1 - the moment of time where output of TON timer rising  
 Y_0 - is inverse to Y0 (wiil be inverted in next PLC cycle) and is shifted by one PLC cycle time  
