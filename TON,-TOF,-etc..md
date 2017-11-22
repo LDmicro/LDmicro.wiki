@@ -5,5 +5,6 @@
 
 ![tlo_ld](https://user-images.githubusercontent.com/13471441/33124488-d438f19a-cf85-11e7-9c31-68d22750557b.JPG)  
 
+THI vs OSR+TOF  and   TLO vs OSL+TON  
 ![tlo_thi](https://user-images.githubusercontent.com/13471441/33124570-2752f524-cf86-11e7-979d-d32ab53d2bd5.JPG)  
 
