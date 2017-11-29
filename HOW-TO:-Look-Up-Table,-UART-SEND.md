@@ -16,7 +16,7 @@ The symbol transmission time is about **2 ms** and less than the PLC cycle time 
 Data transmitting driven by UART baud rate, sends the symbols at irregular intervals, but faster.  
 ![default](https://user-images.githubusercontent.com/13471441/33370122-47ebdf3e-d4ff-11e7-8f75-2ef5cc2ac5ea.png)  
 Enlarged view.  
-![default](https://user-images.githubusercontent.com/13471441/33370593-affe8440-d500-11e7-848f-5b283dc6325e.png)  
+![default](https://user-images.githubusercontent.com/13471441/33371991-29504a28-d505-11e7-9840-ab34cc6a0d67.png)  
 
 Both cases work correctly in LDmicro.  
 
