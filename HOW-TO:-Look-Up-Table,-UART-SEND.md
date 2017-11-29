@@ -5,6 +5,7 @@ In simulation mode, it looks like this
 
 But there is a nuance associated with PLC Cycle Time and UART Baud Rate  
 ![default](https://user-images.githubusercontent.com/13471441/33367853-9b278b78-d4f8-11e7-8cc0-3e9a66e58311.png)  
+![lut1.ld](https://user-images.githubusercontent.com/13471441/33373115-248cdb10-d509-11e7-9230-5dbd91d43fcb.png)  
 
 **A)** The symbol transmission time is about **2 ms** and less than the PLC cycle time **3 ms**.  
 Data transmitting driven by PLC cycle time, sends the symbols at regular intervals.  
