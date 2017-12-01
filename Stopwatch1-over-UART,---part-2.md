@@ -27,6 +27,8 @@ YPlcCycleDuty has a duty сycle of more than 100%. Some PLC cycle times is longe
 Serial.flush () was used instead of simply return the Ready / Busy flag.  
 ![default](https://user-images.githubusercontent.com/13471441/33481670-39c0299c-d69e-11e7-8c00-f1220ce204c3.png)  
 
+[SWATCH1_hex_asm.ZIP](https://github.com/LDmicro/LDmicro/files/1521540/SWATCH1_hex_asm.ZIP)  
+
 **b)**  
 ![default](https://user-images.githubusercontent.com/13471441/33481348-c4d2cb36-d69c-11e7-9758-90b440ed02a1.png)  
 Not ideal PLC cycle timing.  
@@ -34,4 +36,6 @@ Not ideal PLC cycle timing.
 Where is the overhead in IsPlcInterval()?  
 ![default](https://user-images.githubusercontent.com/13471441/33481518-8b7316f6-d69d-11e7-8262-3781f74f6f5b.png)  
 
+[SWATCH1_arduino.ZIP](https://github.com/LDmicro/LDmicro/files/1521541/SWATCH1_arduino.ZIP)  
 
+Any questions to LDmicro.GitHub@gmail.com.  
