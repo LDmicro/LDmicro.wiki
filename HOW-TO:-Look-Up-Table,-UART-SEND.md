@@ -11,6 +11,10 @@ But there is a nuance associated with PLC Cycle Time and UART Baud Rate
 Data transmitting driven by PLC cycle time, sends the symbols at regular intervals.  
 ![default](https://user-images.githubusercontent.com/13471441/33370101-31cadcaa-d4ff-11e7-88ea-f724c96cc534.png)  
 Enlarged view.  
+Ybusy - yellow.  
+Yinc - blue.  
+UART TX - red.  
+Ycycle - green.  
 ![default](https://user-images.githubusercontent.com/13471441/33370561-8f13198a-d500-11e7-9a97-79a76506b119.png)  
 
 **B)** The symbol transmission time is about **2 ms** and less than the PLC cycle time **1 ms**.  
