@@ -1,3 +1,4 @@
+[Stopwatch1 over UART](https://github.com/LDmicro/LDmicro/wiki/Stopwatch1-over-UART), part 1.  
 ![default](https://user-images.githubusercontent.com/13471441/33474948-33ae2770-d685-11e7-95db-5474398c967a.png)  
 
 **Example 1.** LDmicro "Compile HEX->ASM". Debugging in Proteus.  
@@ -26,7 +27,6 @@ YPlcCycleDuty has a duty сycle of more than 100%. Some PLC cycle times is longe
 ![default](https://user-images.githubusercontent.com/13471441/33481535-a1d9f91e-d69d-11e7-9a5e-d495f21e2978.png)  
 Serial.flush () was used instead of simply return the Ready / Busy flag.  
 ![default](https://user-images.githubusercontent.com/13471441/33481670-39c0299c-d69e-11e7-8c00-f1220ce204c3.png)  
-
 [SWATCH1_hex_asm.ZIP](https://github.com/LDmicro/LDmicro/files/1521540/SWATCH1_hex_asm.ZIP)  
 
 **b)**  
@@ -35,7 +35,6 @@ Not ideal PLC cycle timing.
 ![default](https://user-images.githubusercontent.com/13471441/33481546-b1e2269c-d69d-11e7-8041-c605ab82ff0e.png)  
 Where is the overhead in IsPlcInterval()?  
 ![default](https://user-images.githubusercontent.com/13471441/33481518-8b7316f6-d69d-11e7-8262-3781f74f6f5b.png)  
-
 [SWATCH1_arduino.ZIP](https://github.com/LDmicro/LDmicro/files/1521541/SWATCH1_arduino.ZIP)  
 
 Any questions to LDmicro.GitHub@gmail.com.  
