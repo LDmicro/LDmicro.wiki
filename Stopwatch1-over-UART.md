@@ -27,4 +27,7 @@ SWATCH1\PROTEUS directory in zip file contain Proteus_v7.1 project with PIC16F87
 
 Tested at Atmega328, Atmega8.
 
-Any questions to Ihor Nehrutsa, LDmicro.GitHub@gmail.com. 
+Any questions to Ihor Nehrutsa, LDmicro.GitHub@gmail.com.  
+
+[Stopwatch1 over UART, part 2](https://github.com/LDmicro/LDmicro/wiki/Stopwatch1-over-UART,---part-2)  
+
