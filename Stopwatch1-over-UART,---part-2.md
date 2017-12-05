@@ -16,6 +16,7 @@ YPlcCycleDuty and YDisplayBusy has duty сycle near 50%.
 ![default](https://user-images.githubusercontent.com/13471441/33478114-dc1509d2-d690-11e7-95b8-14e9240569d9.png)  
 ![default](https://user-images.githubusercontent.com/13471441/33478298-7d8ea372-d691-11e7-8fd3-e86d67f4d58a.png)  
 ![default](https://user-images.githubusercontent.com/13471441/33478327-980eed38-d691-11e7-91de-6188e3ed92f8.png)  
+[SWATCH1_hex_asm.ZIP](https://github.com/LDmicro/LDmicro/files/1521540/SWATCH1_hex_asm.ZIP)  
 
 **Example 2.** LDmicro "Compile Sketch for ARDUINO". Debugging in Proteus.  
 ![default](https://user-images.githubusercontent.com/13471441/33481113-c4217b7a-d69b-11e7-835b-b8d1eb627bc7.png)  
@@ -27,7 +28,6 @@ YPlcCycleDuty has a duty сycle of more than 100%. Some PLC cycle times is longe
 ![default](https://user-images.githubusercontent.com/13471441/33481535-a1d9f91e-d69d-11e7-9a5e-d495f21e2978.png)  
 Serial.flush () was used instead of simply return the Ready / Busy flag.  
 ![default](https://user-images.githubusercontent.com/13471441/33481670-39c0299c-d69e-11e7-8c00-f1220ce204c3.png)  
-[SWATCH1_hex_asm.ZIP](https://github.com/LDmicro/LDmicro/files/1521540/SWATCH1_hex_asm.ZIP)  
 
 **b)**  
 ![default](https://user-images.githubusercontent.com/13471441/33481348-c4d2cb36-d69c-11e7-9758-90b440ed02a1.png)  
