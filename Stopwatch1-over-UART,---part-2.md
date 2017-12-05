@@ -39,10 +39,12 @@ Where is the overhead in IsPlcInterval()?
 
 **Example 3.** LDmicro "Compile AVR-GCC, Atmel AVR Toolchain, WinAVR C". Debugging in Proteus.  
 ![default](https://user-images.githubusercontent.com/13471441/33582705-261bafec-d95f-11e7-9d69-f0b1a8278f71.png)  
-[SWATCH1_AvrStudio.ZIP](https://github.com/LDmicro/LDmicro/files/1529171/SWATCH1_AvrStudio.ZIP)  
+The Proteus screenshots are the same as in example 1, part b).  
+[SWATCH1_AvrStudio.ZIP](https://github.com/LDmicro/LDmicro/files/1529188/SWATCH1_AvrStudio.ZIP)  
 
 **Example 4.** LDmicro "Compile CodeVisionAVR C". Debugging in Proteus.  
 ![default](https://user-images.githubusercontent.com/13471441/33582369-9151ab4c-d95d-11e7-8cfa-da7168cd443b.png)  
-[SWATCH1_CvAvr.ZIP](https://github.com/LDmicro/LDmicro/files/1529170/SWATCH1_CvAvr.ZIP)  
+The Proteus screenshots are the same as in example 1, part b).  
+[SWATCH1_CvAvr.ZIP](https://github.com/LDmicro/LDmicro/files/1529187/SWATCH1_CvAvr.ZIP)  
 
 Any questions to LDmicro.GitHub@gmail.com.  
