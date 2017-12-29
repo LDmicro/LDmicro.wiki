@@ -1,4 +1,4 @@
-Simple sample of stopwatch.
+A simple sample of the stopwatch.
 
 Many MCU devices have a hardware UART/USART. You can connect UART to COM port of your PC and operate with your MCU via HyperTerminal(Putty etc).
 
@@ -29,5 +29,7 @@ Tested at Atmega328, Atmega8.
 
 Any questions to Ihor Nehrutsa, LDmicro.GitHub@gmail.com.  
 
-[Stopwatch1 over UART, part 2](https://github.com/LDmicro/LDmicro/wiki/Stopwatch1-over-UART,---part-2)  
+AVR users continue with [Stopwatch1 over UART, part 2](https://github.com/LDmicro/LDmicro/wiki/Stopwatch1-over-UART,---part-2)  
+PIC users continue with [Stopwatch1 over UART, part 3](https://github.com/LDmicro/LDmicro/wiki/Stopwatch1-over-UART,-
+part-3)  
 
