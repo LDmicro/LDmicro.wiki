@@ -30,6 +30,4 @@ Tested at Atmega328, Atmega8.
 Any questions to Ihor Nehrutsa, LDmicro.GitHub@gmail.com.  
 
 AVR users continue with [Stopwatch1 over UART, part 2](https://github.com/LDmicro/LDmicro/wiki/Stopwatch1-over-UART,---part-2)  
-PIC users continue with [Stopwatch1 over UART, part 3](https://github.com/LDmicro/LDmicro/wiki/Stopwatch1-over-UART,-
-part-3)  
-
+PIC users continue with [Stopwatch1 over UART, part 3](https://github.com/LDmicro/LDmicro/wiki/Stopwatch1-over-UART;-part-3)  
