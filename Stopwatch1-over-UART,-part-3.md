@@ -23,13 +23,15 @@ YPlcCycleDuty and YDisplayBusy has duty сycle near 50%.
 [SWATCH1_hex_asm_pic.ZIP](https://github.com/LDmicro/LDmicro/files/1592777/SWATCH1_hex_asm_pic.ZIP)  
 
 **Example 2.** LDmicro "Compile HI-TECH C for PIC". Debugging in Proteus.  
-![default](https://user-images.githubusercontent.com/13471441/33582705-261bafec-d95f-11e7-9d69-f0b1a8278f71.png)  
+![default](https://user-images.githubusercontent.com/13471441/34433533-b499ab20-ec88-11e7-91a7-7a2a952db033.png)  
+![default](https://user-images.githubusercontent.com/13471441/34433472-4dfa6ddc-ec88-11e7-8d47-c7a2592a21ec.png)  
 The Proteus screenshots are the same as in example 1, part b).  
-[SWATCH1_AvrStudio.ZIP](https://github.com/LDmicro/LDmicro/files/1529188/SWATCH1_AvrStudio.ZIP)  
+[SWATCH1_HI_TECH_C.ZIP](https://github.com/LDmicro/LDmicro/files/1592849/SWATCH1_HI_TECH_C.ZIP)  
 
-**Example 3.** LDmicro "Compile CodeVisionAVR C". Debugging in Proteus.  
-![default](https://user-images.githubusercontent.com/13471441/33582369-9151ab4c-d95d-11e7-8cfa-da7168cd443b.png)  
-The Proteus screenshots are the same as in example 1, part b).  
-[SWATCH1_CvAvr.ZIP](https://github.com/LDmicro/LDmicro/files/1529187/SWATCH1_CvAvr.ZIP)  
+**Example 3.** LDmicro "Compile CCS C for PIC". Debugging in Proteus.  
+![default](https://user-images.githubusercontent.com/13471441/34434260-831f1486-ec8d-11e7-9086-48a699cb56f9.png)  
+There is problem with PLC cycle time.  
+![default](https://user-images.githubusercontent.com/13471441/34434236-51bfb954-ec8d-11e7-9b4f-9c6688c6eb96.png)  
+[SWATCH1_CCS_PIC_C.ZIP](https://github.com/LDmicro/LDmicro/files/1592898/SWATCH1_CCS_PIC_C.ZIP)  
 
 Any questions to LDmicro.GitHub@gmail.com.  
