@@ -4,6 +4,7 @@
 [LDmicro and Arduino](https://github.com/LDmicro/LDmicro/wiki/LDmicro-and-Arduino)  
 [HOW TO: Using LDmicro and Arduino board without an Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Using-LDmicro-and-Arduino-board-without-an-Arduino-software)  
 [HOW TO: Integrate LDmicro and Arduino software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-Arduino-software)  
+[LDmicro to Arduino. Step by step.](https://github.com/LDmicro/LDmicro/wiki/LDmicro-to-Arduino.-Step-by-step.)  
 
 [HOW TO: Integrate LDmicro and AVR Studio or PIC MPLAB software](https://github.com/LDmicro/LDmicro/wiki/HOW-TO:-Integrate-LDmicro-and-AVR-Studio-or-PIC-MPLAB-software)  
 
