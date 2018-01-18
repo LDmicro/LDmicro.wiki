@@ -31,3 +31,6 @@ And as usual, you can also choose the target processor in LDmicro and compile he
 I do not guarantee the absence of errors, but I tried.  
 Tested at ATmega328p on the Arduino Nano.  
 Send you own ld file to LDmicro.GitHub@gmail.com and receive 4 generated for Arduino files.  
+Any questions to LDmicro.GitHub@gmail.com.  
+
+P.S. See also [LDmicro to Arduino. Step by step.](https://github.com/LDmicro/LDmicro/wiki/LDmicro-to-Arduino.-Step-by-step.)  
