@@ -12,4 +12,8 @@ or 'Atmel AVR ATmega2560 100-TQFP' for 'Arduino Mega 2560' board.
 ![default](https://user-images.githubusercontent.com/13471441/35111640-5f047864-fc84-11e7-8bc2-9194a69c6914.png)  
 4. Select menu 'Compile Sketch for ARDUINO'  
 ![default](https://user-images.githubusercontent.com/13471441/35111948-3f72f2ea-fc85-11e7-96e9-835c215dcf30.png)  
+Every compile LDmicro.exe generete four files: 'traffic.cpp traffic.h ladder.h_ traffic.ino_'.  
+After compile LDmicro.exe exeute 'LDmicro\buildXXX\postCompile.bat'.  
+If not exist 'ladder.h' 'LDmicro\buildXXX\postCompile.bat' copy 'ladder.h_' to 'ladder.h'.  
+If not exist 'traffic.ino' 'postCompile.bat' copy 'traffic.ino_' to 'traffic.ino'.  
 ![default](https://user-images.githubusercontent.com/13471441/35112645-54de7102-fc87-11e7-8515-0b7598e2de31.png)  
