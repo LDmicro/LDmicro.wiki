@@ -29,6 +29,7 @@ Try 'Sketch->Verify/Compile' menu. Get an error.
 ![default](https://user-images.githubusercontent.com/13471441/35122109-5b60bb74-fca6-11e7-8c29-888aae05bbd6.png)  
 6. Look at  
 ![ard_mappin_168_328](https://user-images.githubusercontent.com/13471441/35122571-e396e800-fca7-11e7-9854-f834e265dc4d.jpg)  
-Set proper in/out pins in 'LDmicro\traffic\ARDUINO\traffic\ladder.h' file, then recompile  
+Set proper in/out pins in 'LDmicro\traffic\ARDUINO\traffic\ladder.h' file, then recompile sketch.  
 ![default](https://user-images.githubusercontent.com/13471441/35123214-fbe5638a-fca9-11e7-8175-ce4dc6abeae5.png)  
 7. Try 'Sketch->Upload' menu.  
+8. Test work of boad.  
