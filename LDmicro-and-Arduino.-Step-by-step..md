@@ -1,4 +1,15 @@
 1. Download latest LDmicro release buildXXX.zip and samples.zip(optional) from  
 https://github.com/LDmicro/LDmicro/releases  
 ![default](https://user-images.githubusercontent.com/13471441/35108796-2aa130be-fc7d-11e7-8bae-02d0303bf37e.png)  
-2. Extract files in empty LDmicro directory.  
+2. Create directory 'LDmicro'.  
+Extract zip files into directories 'LDmicro\buildXXX' and 'LDmicro\samples'.  
+Create directory 'LDmicro\traffic' and copy 'LDmicro\samples\traffic.ld' to 'LDmicro\traffic'.  
+![default](https://user-images.githubusercontent.com/13471441/35110668-0a879b7e-fc82-11e7-96c5-03961f05bc78.png)  
+3. Start 'LDmicro\buildXXX\ldmicro.exe' or localized 'LDmicro\buildXXX\ldmicro-xx.exe'.  
+Open 'LDmicro\samples\traffic.ld'.  
+Select microcontroller 'Atmel AVR ATmega328 28-PDIP' for 'Arduino UNO' board  
+or 'Atmel AVR ATmega2560 100-TQFP' for 'Arduino Mega 2560' board.  
+![default](https://user-images.githubusercontent.com/13471441/35111640-5f047864-fc84-11e7-8bc2-9194a69c6914.png)  
+4. Select menu 'Compile Sketch for ARDUINO'  
+![default](https://user-images.githubusercontent.com/13471441/35111948-3f72f2ea-fc85-11e7-96e9-835c215dcf30.png)  
+![default](https://user-images.githubusercontent.com/13471441/35112645-54de7102-fc87-11e7-8515-0b7598e2de31.png)  
