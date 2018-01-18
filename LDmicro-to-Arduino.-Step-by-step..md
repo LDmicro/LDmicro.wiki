@@ -33,3 +33,5 @@ Set proper in/out pins in 'LDmicro\traffic\ARDUINO\traffic\ladder.h' file, then 
 ![default](https://user-images.githubusercontent.com/13471441/35123214-fbe5638a-fca9-11e7-8175-ce4dc6abeae5.png)  
 7. Try 'Sketch->Upload' menu.  
 8. Test work of boad.  
+
+Any questions to LDmicro.GitHub@gmail.com  
