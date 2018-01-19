@@ -20,6 +20,7 @@ TON, TOF timers in LDmicro v2.3 are shorter than those specified in the LD file.
 ***
 **2) v3.5.3**
 
+**TON**  
 **2 ms** TON as expected in LDmicro v3.5.3 !!!  
 ![ton_x3_v353](https://user-images.githubusercontent.com/13471441/31823256-32b2e3ac-b5b4-11e7-9871-f0699dc73425.JPG)  
 
@@ -36,10 +37,10 @@ TON, TOF timers in LDmicro v2.3 are shorter than those specified in the LD file.
 LD, Proteus, pictures in [x3.zip](https://github.com/LDmicro/LDmicro/files/1403426/x3.zip). Try to simulate.  
 
 **v3.5.3 PRO**  
-When we make delays based on TON, TOF, RTO and when delays follow one after another (sequential on or off) (sequential rising or falling), we get the correct time delays. See sequences Y0->Y1-Y2 on upper picture.  
+* When we make delays based on TON, TOF, RTO and when delays follow one after another (sequential on or off) (sequential rising or falling), we get the correct time delays. See the sequences Y0->Y1-Y2 on upper picture.  
 
 **v3.5.3 CONTRA**  
-When we use TON, TOF, RTO to generate cyclic signals and use sefl-reset we should take into consideration sefl-reset cycle.
+* When we use TON, TOF, RTO to generate cyclic signals and use sefl-reset we should take into consideration sefl-reset cycle.
 
 **RTO**  
 ![default](https://user-images.githubusercontent.com/13471441/31826085-c71ebcfc-b5bc-11e7-966f-e4f70e236112.png)  
@@ -56,6 +57,14 @@ Y_0 - is inverse to Y0 (wiil be inverted in next PLC cycle) and is shifted by on
 Y_0 - input of the T0 TON 4 ms timer  
 Y2 - shows the ticks of the TON timer  
 
+**3) v4.3.6**  
+Timer delay calculated as in v3.5.3 and  
+you can adjust the delay  
+![default](https://user-images.githubusercontent.com/13471441/35154619-8689545e-fd33-11e7-97ef-477fd1fb843e.png)  
+When LDmicro open LD files marked inside as LDmicro0.1, then adjust -1 is applied as in v2.3.  
 
-**TOF**  
+**Advantages:**  
+* More user-friendly in some cases.  
+* More backward compatibility.  
 
+Please give more special cases with timers to LDmicro.GitHub@gmail.com  
