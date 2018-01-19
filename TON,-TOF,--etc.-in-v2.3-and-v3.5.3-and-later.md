@@ -1,3 +1,4 @@
+**1) v2.3**  
 **Attention!** TON, TOF, RTO timers in LDmicro v2.3 are **shorter** than those specified in the LD file. They **shorter** at one PLC cycle time.
 
 **TON**  
@@ -5,6 +6,20 @@
 TON, TOF timers in LDmicro v2.3 are shorter than those specified in the LD file.  
 **1 ms** instead **2 ms**  in LDmicro v2.3 !!!  
 ![ton_x3_v23](https://user-images.githubusercontent.com/13471441/31823130-b9cfc2e8-b5b3-11e7-911a-2bf12ee24a80.JPG)  
+
+**Disadvantages:**  
+* Timers are shorter than expected. When the timer delay time is set to 2 * PLC cycle time, then the actual timer delay is 1 * PLC cycle time, and the deviation is 50%.  
+![default](https://user-images.githubusercontent.com/13471441/35152606-b09e897e-fd2b-11e7-937d-7bd9b422e637.png)  
+* It is not possible to set a timer delay equal to the PLC cycle time.  
+
+**Advantages:**
+* In some special rungs, it becomes the user-friendly effect.  
+![default](https://user-images.githubusercontent.com/13471441/35153113-d51af402-fd2d-11e7-9787-bff191306acd.png)  
+
+
+***
+**2) v3.5.3**
+
 **2 ms** TON as expected in LDmicro v3.5.3 !!!  
 ![ton_x3_v353](https://user-images.githubusercontent.com/13471441/31823256-32b2e3ac-b5b4-11e7-9871-f0699dc73425.JPG)  
 
