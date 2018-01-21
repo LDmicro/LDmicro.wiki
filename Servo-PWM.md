@@ -36,7 +36,7 @@ with 2,88 degrees per step.
 0 degrees, 1.5 ms, duty 93  
 ![default](https://user-images.githubusercontent.com/13471441/35199828-6b7afcaa-ff0c-11e7-8bf8-5a7606219a29.png)  
 
-LDmicro v4.3.6 tested in Proteus.
+LDmicro v4.3.6 tested in Proteus. [servo pwm.zip](https://github.com/LDmicro/LDmicro/files/1650317/servo.pwm.zip)  
 
 **2. PIC**  
 TODO  
