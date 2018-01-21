@@ -14,14 +14,20 @@ There are two complexity:
 LDmicro will choose the closest achievable frequency; if the error is large (>5%) then it will warn you.  
 You can calculate or mesure the actual PWM frequency or set the knowingly small (large) PWM frequency to get a warning message with achievable frequencies.  
 Thus, we can accept a PWM frequency of **61 Hz** or  
-we can use an external generator of 50*1024*256=**13107200 Hz** instead of 16 MHz and  
+we can use an external generator of 50x1024x256=**13107200 Hz** instead of 16 MHz and  
 get hard **50 Hz** PWM frequency.  
-
 
 * Depending on the timer resolution (8 or 16 bits), the PWM will have 8 bit or 8/9/10 bit resolution.  
 Timers 0 and 2 are usually 8 bit.  
 Timers 1,3,4,5 are usually 16 bit.  
 Use PWM based on timers 1,3,4 or 5 to give a high resolution.  
 
+![default](https://user-images.githubusercontent.com/13471441/35199266-909013ac-ff04-11e7-830f-0f8329833f0e.png)  
+Use 10-bit PWM resolution to get  
+61 Hz PWM frequency with  
+62 motion steps from -90 to 90 degrees  
+with 2,88 degrees per step.  
 
 **2. PIC**  
+TODO  
+
