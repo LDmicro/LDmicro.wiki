@@ -59,7 +59,8 @@ Y2 - shows the ticks of the TON timer
 
 **3) v4.3.6**  
 Timer delay calculated as in v3.5.3 and  
-you can adjust the delay  
+you can adjust the delay.  
+Total timer delay (ms) = Delay (ms) + Adjust * PLC cycle time (ms).  
 ![default](https://user-images.githubusercontent.com/13471441/35154619-8689545e-fd33-11e7-97ef-477fd1fb843e.png)  
 When LDmicro open LD files marked inside as LDmicro0.1, then adjust -1 is applied as in v2.3.  
 
