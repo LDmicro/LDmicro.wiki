@@ -1,7 +1,7 @@
 Discussion 1: [SG90](http://cq.cx/ladder-forum.pl?action=viewthread&parent=6854&tt=1516552395)  
 Discussion 2: [Can't set pwm](http://cq.cx/ladder-forum.pl?action=viewthread&parent=3)  
 [SG90.pdf](https://github.com/LDmicro/LDmicro/files/1650082/SG90.pdf)    
-
+![default](https://user-images.githubusercontent.com/13471441/35199144-cc058c2a-ff02-11e7-86be-0c1164e506b3.png)  
 The SG90 servo requires a time-based pulse with a period of 20 ms (50 Hz) and  
 the workspace is from 1 ms (-90 degrees) to 2 ms (+90 degrees).  
 There are two complexity:  
@@ -9,10 +9,16 @@ There are two complexity:
 * PWM resolution. Workspace is 2 ms - 1 ms = 1 ms. The short workspace reduces PWM resolution at 20 times (20 ms / 1 ms).  
 
 **1. AVR**  
+* The AVR MCU can generate only a few PWM frequencies depending on Fclk, the selected resolution (TOP+1) and the prescaler.  
+![default](https://user-images.githubusercontent.com/13471441/35198917-c0ec214a-fefe-11e7-96df-3d2fdd857d64.png)  
+LDmicro will choose the closest achievable frequency; if the error is large (>5%) then it will warn you.  
+You can calculate or mesure the actual PWM frequency or set the knowingly small (large) PWM frequency to get a warning message with achievable frequencies.  
+Thus, we can accept a PWM frequency of **61 Hz** or  
+we can use an external generator of 50*1024*256=**13107200 Hz** instead of 16 MHz and  
+get hard **50 Hz** PWM frequency.  
 
 
-
-Depending on the timer resolution (8 or 16 bits), the PWM will have 8 bit or 8/9/10 bit resolution.  
+* Depending on the timer resolution (8 or 16 bits), the PWM will have 8 bit or 8/9/10 bit resolution.  
 Timers 0 and 2 are usually 8 bit.  
 Timers 1,3,4,5 are usually 16 bit.  
 Use PWM based on timers 1,3,4 or 5 to give a high resolution.  
