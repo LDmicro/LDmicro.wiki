@@ -9,4 +9,4 @@ Official pages:
 
 Unofficial pages:  
 [LDmicro HOW TO:](https://github.com/LDmicro/LDmicro/wiki/HOW-TO)  
-And also see pages at right column -> -> -> -> -> -> -> -> -> -> -> -> -> -> -> -> ->
+And also see pages at right column > > > > > > > > > > > > > > > > > > > >
