@@ -28,6 +28,15 @@ Use 10-bit PWM resolution to get
 62 motion steps from -90 to 90 degrees  
 with 2,88 degrees per step.  
 
+![default](https://user-images.githubusercontent.com/13471441/35199738-0cae3a12-ff0b-11e7-8025-51abf3f3a0ab.png)  
+-90 degrees, 1 ms, duty 61  
+![default](https://user-images.githubusercontent.com/13471441/35199779-9b0585b8-ff0b-11e7-8a65-d904a87fdcda.png)  
++90 degrees, 2 ms, duty 124  
+![default](https://user-images.githubusercontent.com/13471441/35199788-e22c4cec-ff0b-11e7-9d46-2ec2e2c52557.png)  
+0 degrees, 1.5 ms, duty 93  
+![default](https://user-images.githubusercontent.com/13471441/35199828-6b7afcaa-ff0c-11e7-8bf8-5a7606219a29.png)  
+
+
 **2. PIC**  
 TODO  
 
