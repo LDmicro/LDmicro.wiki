@@ -36,7 +36,14 @@ with 2,88 degrees per step.
 0 degrees, 1.5 ms, duty 93  
 ![default](https://user-images.githubusercontent.com/13471441/35199828-6b7afcaa-ff0c-11e7-8bf8-5a7606219a29.png)  
 
-LDmicro v4.3.6 tested in Proteus. [servo pwm.zip](https://github.com/LDmicro/LDmicro/files/1650317/servo.pwm.zip)  
+LDmicro v4.3.6 tested in Proteus.  
+[servo pwm.zip](https://github.com/LDmicro/LDmicro/files/1650317/servo.pwm.zip)  
 
 **2. PIC**  
-TODO  
+To get a PWM frequency of 50 Hz, you must set the MCU crystal frequency less than 819 kHz.  
+![default](https://user-images.githubusercontent.com/13471441/35228166-b5c208d0-ff98-11e7-939d-f4b6fca800b2.png)  
+0 degrees, 1.5 ms, duty 38  
+![default](https://user-images.githubusercontent.com/13471441/35224085-7b06771e-ff8c-11e7-9287-6bc5f0ea9bbb.png)  
+[servo pwm PIC16F887.zip](https://github.com/LDmicro/LDmicro/files/1652525/servo.pwm.PIC16F887.zip)  
+
+Any questions to LDmicro.GitHub@gmail.com  
