@@ -13,12 +13,37 @@ Most complex sequencies of actions is:
  * Copy Rung -> Paste Rung Into Rung  
  * Select Rung's ->Copy Rung's -> Paste Rung's Into Rung  
 
+Here are some fragments from CHANGES.txt   
+== Release 4.0.3  
+ * Added: Menu Edit->Cut Selected Element (Alt+Del). Then use  menu  
+      Edit->Paste Rung's/Element &Into Rung (Alt+Insert) to insert element  
+      in new position.  
+
+== Release 3.5.0  
+ * Added: Copy-Paste rung's. To select rung's press Shift+Up, Shift+Down,  
+      or Ctrl+LeftMouseKey. Then press Ctrl+Insert to write selected rung's  
+      into buffer(file ldmicro.tmp). Then in new place press Shift+Insert  
+      to insert buffer into LD diagram.  
+
+      For copying only one selected element press Insert, and then Alt+Insert  
+      to Pasting element in new place.  
+
+      If cursor under the selected element, the buffer will be Pasted  
+      below the current rung, otherwise, the buffer will be Pasted before  
+      the current rung.  
+
+ * Added: Open LD file in notepad F4. Its allow you rename variables and  
+      contacts in notepad. You must use "replace all" in notepad for renaming.  
+      Be careful. Recommended to create a reserve copy of LD file before editing.  
+
 ![default](https://user-images.githubusercontent.com/13471441/35612815-c6c1b6a4-0672-11e8-973c-378c61fb24c9.png)  
 
 Legend:  
 '*' - selected rungs  
 'R' - rungs, copied to the clipboard  
-'L' - a leaf, copied to the clipboard  
+'L' - a "Leaf", copied to the clipboard  
+'E' - "End element", copied to the clipboard  
+
 ![default](https://user-images.githubusercontent.com/13471441/35616654-96948c8e-067e-11e8-9a9a-ceff6213b034.png)  
 
 Information: The clipboard functionality is based on the ldmicro.tmp file located in the same folder as ldmicro.exe.  
