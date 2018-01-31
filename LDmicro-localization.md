@@ -1,0 +1,1 @@
+To localize LDmicro use text files. 
