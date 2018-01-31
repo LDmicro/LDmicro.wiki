@@ -1,0 +1,20 @@
+SetBit, ClearBit, IfBitSet, IfBitClear in variable works with bit number(bit position).  
+Bit # 0 is LSB.  
+
+Bit # - Binary mask - Hexadecimal mask:  
+0 ----- 0b00000001 - 0x01  
+1 ----- 0b00000010 - 0x02  
+2 ----- 0b00000100 - 0x04  
+3 ----- 0b00001000 - 0x08  
+4 ----- 0b00010000 - 0x10  
+5 ----- 0b00100000 - 0x20  
+6 ----- 0b01000000 - 0x40  
+7 ----- 0b10000000 - 0x80  
+etc.
+
+![default](https://user-images.githubusercontent.com/13471441/35619355-709f0d44-0686-11e8-93f4-99b6c0b27080.png)  
+![default](https://user-images.githubusercontent.com/13471441/35619273-26b10d5e-0686-11e8-91e8-6c057cfc3c8a.png)  
+
+[SetBit.zip](https://github.com/LDmicro/LDmicro/files/1681449/SetBit.zip)  
+
+Any questions to LDmicro.GitHub@gmail.com
