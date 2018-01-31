@@ -15,7 +15,7 @@ Most complex sequencies of actions is:
 
 ![default](https://user-images.githubusercontent.com/13471441/35612815-c6c1b6a4-0672-11e8-973c-378c61fb24c9.png)  
 
-Legend:
+Legend:  
 '*' - selected rungs  
 'R' - rungs, copied to the clipboard  
 'L' - a leaf, copied to the clipboard  
