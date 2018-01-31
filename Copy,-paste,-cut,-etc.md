@@ -24,6 +24,9 @@ Here are some fragments from CHANGES.txt
       or Ctrl+LeftMouseKey. Then press Ctrl+Insert to write selected rung's  
       into buffer(file ldmicro.tmp). Then in new place press Shift+Insert  
       to insert buffer into LD diagram.  
+      Information: The clipboard functionality is based on the ldmicro.tmp file  
+      located in the same folder as ldmicro.exe.  
+
 
       For copying only one selected element press Insert, and then Alt+Insert  
       to Pasting element in new place.  
@@ -45,8 +48,6 @@ Legend:
 'E' - "End element", copied to the clipboard  
 
 ![default](https://user-images.githubusercontent.com/13471441/35616654-96948c8e-067e-11e8-9a9a-ceff6213b034.png)  
-
-Information: The clipboard functionality is based on the ldmicro.tmp file located in the same folder as ldmicro.exe.  
 
 But you can not Insert/Paste anything anywhere.  
 There are three kinds of elements:  
