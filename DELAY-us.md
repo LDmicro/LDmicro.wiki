@@ -9,4 +9,6 @@ Delays are 1, 2, 3, 4 μs (Blue graph).
 ![image](https://cloud.githubusercontent.com/assets/13471441/25054531/4cacc49a-2166-11e7-9342-2cd0a8237912.png)  
 LD, asm, HEX, Proteus in [delay_us.zip](https://drive.google.com/file/d/0BxPM0nxFWWU-ZFhDMjBETGlFUkk/view?usp=sharing)  
 
-Any questions to LDmicro.GitHub@gmail.com.  
+Any questions to LDmicro.GitHub@gmail.com  
+
+[DELAY(us) with variable duration](https://github.com/LDmicro/LDmicro/wiki/DELAY(us)-with-variable-duration)  
