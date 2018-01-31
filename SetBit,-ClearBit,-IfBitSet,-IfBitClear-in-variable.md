@@ -16,5 +16,6 @@ etc.
 ![default](https://user-images.githubusercontent.com/13471441/35619273-26b10d5e-0686-11e8-91e8-6c057cfc3c8a.png)  
 
 [SetBit.zip](https://github.com/LDmicro/LDmicro/files/1681449/SetBit.zip)  
+[SetBit_PIC877.zip](https://github.com/LDmicro/LDmicro/files/1681488/SetBit_PIC877.zip)  
 
 Any questions to LDmicro.GitHub@gmail.com
