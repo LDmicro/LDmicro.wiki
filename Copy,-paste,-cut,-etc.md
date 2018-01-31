@@ -1,4 +1,4 @@
-LDmicro supports Copy/Paste, Cat/Paste, etc.  
+LDmicro supports Copy/Paste, Cut/Paste, etc.  
 Typical sequencies of actions is:  
  * Copy Rung -> Paste Rung  
  * Cut Rung -> Paste Rung  
