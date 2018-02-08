@@ -18,4 +18,17 @@ etc.
 [SetBit.zip](https://github.com/LDmicro/LDmicro/files/1681449/SetBit.zip)  
 [SetBit_PIC877.zip](https://github.com/LDmicro/LDmicro/files/1681488/SetBit_PIC877.zip)  
 
+**Updated**  
+![default](https://user-images.githubusercontent.com/13471441/35968017-562505cc-0ccb-11e8-87ea-ec5624b17de2.png)  
+var must be a variable, not a literal value.  
+The size of var must be from 1 to 4 bytes.  
+bit can be a literal number or a variable.  
+bit can have a value of:  
+0-7 if sizeof(var) == 1 byte,  
+0-15 if sizeof(var) == 2 bytes,  
+0-23 if sizeof(var) == 3 bytes,  
+0-31 if sizeof(var) == 4 bytes.  
+
+[SetBit_PIC877_ATmega2560.zip](https://github.com/LDmicro/LDmicro/files/1706597/SetBit_PIC877_ATmega2560.zip)  
+
 Any questions to LDmicro.GitHub@gmail.com
