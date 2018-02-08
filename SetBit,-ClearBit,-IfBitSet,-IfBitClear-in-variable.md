@@ -28,6 +28,7 @@ bit can have a value of:
 0-15 if sizeof(var) == 2 bytes,  
 0-23 if sizeof(var) == 3 bytes,  
 0-31 if sizeof(var) == 4 bytes.  
+![default](https://user-images.githubusercontent.com/13471441/35968334-316425c8-0ccc-11e8-91bf-b56fc3884a3a.png)  
 
 [SetBit_PIC877_ATmega2560.zip](https://github.com/LDmicro/LDmicro/files/1706597/SetBit_PIC877_ATmega2560.zip)  
 
