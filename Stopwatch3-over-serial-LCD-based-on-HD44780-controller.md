@@ -7,6 +7,8 @@ SAMSUNG KS0066 - 16COM/40SEG Driver & Controller for dot matrix LCD
  [ks0066.pdf](https://github.com/LDmicro/LDmicro/files/552571/ks0066.pdf)  
 Angstrem An6866 - 16COM/40SEG LCD
  [An6866.pdf](https://github.com/LDmicro/LDmicro/files/552602/AN6866.pdf)  
+Short command list:  
+![v2 2-lcd-commands](https://user-images.githubusercontent.com/13471441/36196291-f092487a-1178-11e8-97bf-a00aef2afc90.jpg)  
 
 [LCD Simulator](http://www.dinceraydin.com/djlcdsim/djlcdsim.html)  
 
