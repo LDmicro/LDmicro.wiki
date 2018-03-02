@@ -51,4 +51,6 @@ To set internal oscillator frequency to **8 MHz** you need to change OSCCON: OSC
 to 0x78  
 ![default](https://user-images.githubusercontent.com/13471441/33263497-c593d4de-d372-11e7-9549-b4fdf410d8f1.png)  
 
+[PIC Configuration Bits (part 3)](https://github.com/LDmicro/LDmicro/wiki/PIC-Configuration-Bits-(part-3))  
+
 Any questions to LDmicro.GitHub@gmail.com  
