@@ -18,5 +18,12 @@ Some disadvantages present:
 * TODO
 Please send LD examples to LDmicro.GitHub@gmail.com
 
-You can use Classic PLC scan cycle with LDmicro:  
+You can use Classic PLC scan cycle style with LDmicro:  
 ![default](https://user-images.githubusercontent.com/13471441/39188440-7bda8056-47d8-11e8-890e-5730ab07e9b3.png)  
+
+RS or SR trigger priority (by DanielH)
+![default](https://user-images.githubusercontent.com/13471441/39189909-1fc3a91a-47dc-11e8-8561-1435a53260fe.png)  
+
+[PLC and safety.zip](https://github.com/LDmicro/LDmicro/files/1942913/PLC.and.safety.zip)  
+
+Any additions are welcome LDmicro.GitHub@gmail.com
