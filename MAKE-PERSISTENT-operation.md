@@ -4,6 +4,7 @@ This page caused by [LDmicro Forum - PERSISTENT function](http://cq.cx/ladder-fo
 The internal implementation of the "MAKE PERSISTENT" operation can be seen in the pseudocode in the pl file.  
 Press Alt + F5 after simulation or compilation to open the pl file.  
 ![default](https://user-images.githubusercontent.com/13471441/39616554-b0102c1e-4f84-11e8-8559-10ff1189246d.png)  
+[persistent.zip](https://github.com/LDmicro/LDmicro/files/1976837/persistent.zip)  
 
 * Is the EEPROM variable updates only if it changes?  
 Yes.  
