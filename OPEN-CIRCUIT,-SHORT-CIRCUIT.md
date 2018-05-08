@@ -17,5 +17,7 @@ This example demonstrates a non-obvious switching of the signal level at the out
 
 * Note 2: Please add more examples.
 
+* 'SHORT CIRCUIT' element does not change the hex code of the rung. It needs only for cover(wrap over) the 'OPEN CIRCUIT' element.  
+
 Any questions welcome to the forum or LDmicroGitHub@gmail.com  
 
