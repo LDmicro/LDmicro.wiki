@@ -18,6 +18,16 @@ This example demonstrates a non-obvious switching of the signal level at the out
 * Note 1.b: Similarly Y1 switching take place when the MASTER CONTROL RELAY element used.  
 ![default](https://user-images.githubusercontent.com/13471441/39898941-cf4b7b0a-54c1-11e8-9c4d-328075aa286e.png)  
 
+* Note 1.c: Avoid Y1 switching with the GOTO element.  
+Instructions are compiled and placed in hex code but will be skipped by GOTO.  
+![default](https://user-images.githubusercontent.com/13471441/39899468-ba73b83e-54c4-11e8-98fe-d06084787cb3.png)  
+
+* Note 1.d: Use Classic PLC scan cycle style with LDmicro:  
+* 1) Transfer inputs to internal relays.  
+* 2) SOLVE LADDER (Any number of operations with the internel relays).  
+* 3) Transfer internal relays to outputs.  
+See [PLC and safety](https://github.com/LDmicro/LDmicro/wiki/PLC-and-safety)  
+
 * Note 2: Please add more examples.
 
 * 'SHORT CIRCUIT' element does not change the hex code of the rung. It needs only for cover(wrap over) the 'OPEN CIRCUIT' element.  
