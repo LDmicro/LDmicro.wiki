@@ -10,10 +10,13 @@ The code for the rung containing the 'OPEN CIRCUIT' is included in the final hex
 * I can see the possibility if the 'OPEN CIRCUIT' element is within a compound ladder rung but what happens when the entire rung is effectively disabled by the open circuit element?  
 Instructions are compiled (and then executed in the microcontroller) following the ladder diagram, from left to right and from top to bottom. 
 
-* Note 1: The normal 'COIL' element transfers the input state to the output pin of the MCU without fail.  
+* Note 1.a: The normal 'COIL' element transfers the input state to the output pin of the MCU without fail.  
 This example demonstrates a non-obvious switching of the signal level at the output pin Y1.  
 ![default](https://user-images.githubusercontent.com/13471441/39770673-5e6bb7f8-52f8-11e8-95c5-f65d0bfb1aa4.png)  
 [OPEN_CIRCUIT.ZIP](https://github.com/LDmicro/LDmicro/files/1984924/OPEN_CIRCUIT.ZIP)  
+
+* Note 1.b: Similarly Y1 switching take place when the MASTER CONTROL RELAY element used.  
+![default](https://user-images.githubusercontent.com/13471441/39898941-cf4b7b0a-54c1-11e8-9c4d-328075aa286e.png)  
 
 * Note 2: Please add more examples.
 
