@@ -8,5 +8,6 @@ Official pages:
 [Microcontroller Interfacing](http://cq.cx/interface.pl)  
 
 Unofficial pages:  
+[LDmicro HOW IT WORK:](https://github.com/LDmicro/LDmicro/wiki/LDmicro-HOW-IT-WORK:)  
 [LDmicro HOW TO:](https://github.com/LDmicro/LDmicro/wiki/HOW-TO)  
-And also see pages at right column > > > > > > > > > > > > > > > > > > > > > > > > > > > >
+And also see pages at right column > > > > > > > > > > > > > > > > > > > > > > > > > > > >  
