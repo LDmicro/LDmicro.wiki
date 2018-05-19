@@ -7,4 +7,5 @@ Do not forget to change the settings of your serial monitor.
 [boude.zip](https://github.com/LDmicro/LDmicro/files/2019213/boude.zip)  
 
 Any questions to LDmicro.GitHub@gmail.com  
+Discussion at page [LDmicro Forum](http://cq.cx/ladder-forum.pl?action=viewthread&parent=7350&tt=1526721283)  
 
