@@ -17,7 +17,7 @@ The operation MOV #Caddr = 0x07070707 writes to the ports: #PORTA = 7; #PORTB = 
 ![default](https://user-images.githubusercontent.com/13471441/40353729-db3aedcc-5dba-11e8-8787-ae78c8b80e83.png)  
 [portsPIC16F887_3.zip](https://github.com/LDmicro/LDmicro/files/2025891/portsPIC16F887_3.zip)  
 
-* **Example 3.**  ATmega2560: Copying from an indirect address to an indirect address.  
+* **Example 4.**  ATmega2560: Calculating the indirect address.  
 ![default](https://user-images.githubusercontent.com/13471441/40354748-4053f5c6-5dbd-11e8-8379-e6369791d87a.png)  
 ![default](https://user-images.githubusercontent.com/13471441/40354894-aab0095a-5dbd-11e8-8424-f6df5f28b042.png)  
 [portsATmega2560_1.zip](https://github.com/LDmicro/LDmicro/files/2025975/portsATmega2560_1.zip)  
