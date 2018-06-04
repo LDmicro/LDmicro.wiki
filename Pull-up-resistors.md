@@ -32,7 +32,7 @@ Then in LDmicro, you do not need to negate input Xsensor to normal logic.
 Use an external resistor RpuExt (See Figure 14.1), if there is no internal pull-up.  
 
 **3)** There is a safety problem when using a pull-up resistor.  
-When a contact is incorrectly configured as an output and accidentally connected to the ground, the pin can grill.  
+When a contact is incorrectly configured as an output and set to 1(high level) and accidentally connected to the ground, the pin can grill.  
 ![image](https://user-images.githubusercontent.com/13471441/40920789-40877d48-6816-11e8-8a4a-ff445211825f.png)  
 
 **4)** See also AN1785 [ESD and EOS Causes, Differences and Prevention](http://ww1.microchip.com/downloads/en/AppNotes/00001785a.pdf)  
