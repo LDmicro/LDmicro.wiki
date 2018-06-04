@@ -7,6 +7,7 @@ Bit – PUD: Pull-up Disable.
 When this bit is written to one, the I/O ports pull-up resistors are disabled even if the DDxn and PORTxn Registers
 are configured to enable the pull-up resistor ({DDxn, PORTxn} = 0b01).  
 **MCUCR address is 0x55.** See datasheet for detail.  
+![atmega328p_pullupresistor](https://user-images.githubusercontent.com/13471441/40921314-c7bb7e76-6817-11e8-9042-fdd971dbdd3f.JPG)  
 PUD bit differs for various MCU's:  
 **PUD bit is 4** for ATmega1281, ATmega1284P, ATmega164P, ATmega168, ATmega16U4, ATmega2560, ATmega2561, ATmega324P, ATmega324PA, ATmega328P, ATmega32U4, ATmega48, ATmega640, ATmega644, ATmega88, etc.  
 Use once SetBit(0x55, 4) instruction to disable all pull up resistors.  
