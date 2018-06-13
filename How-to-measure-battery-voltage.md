@@ -2,7 +2,8 @@ Discussion at the [LDmicro Forum - How to measure battery voltage using ATmega8 
 ATmega8 operating voltages are Vcc = 2.7-5.5V.  
 The AVCC pin on the device should be connected to the digital VCC supply voltage via an LC network L1-C1.  
 Internal Voltage Reference Vref = 2.56V +/-10% with external capacitor C2 at AREF pin is selected.  
-R1-R2 is measurement divider to avoid Vadc2 > Vcc.  
+To select the internal voltage reference, see [ADC Voltage Reference](https://github.com/LDmicro/LDmicro/wiki/ADC-Voltage-Reference).  
+R1-R2 is measurement divider to avoid Vadc2 > Vref.  
 SW1 and RV1 - the simulation model of a battery.  
 ![image](https://user-images.githubusercontent.com/13471441/41354403-98d122b6-6f27-11e8-97b8-d9bd88ef0dcc.png)  
 ![image](https://user-images.githubusercontent.com/13471441/41354980-0a4052e0-6f29-11e8-91a3-7aef83a6642a.png)  
