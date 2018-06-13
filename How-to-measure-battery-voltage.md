@@ -4,4 +4,9 @@ The AVCC pin on the device should be connected to the digital VCC supply voltage
 Internal Voltage Reference Vref = 2.56V +/-10% with external capacitor C2 at AREF pin is selected.  
 R1-R2 is measurement divider to avoid Vadc2 > Vcc.  
 SW1 and RV1 - the simulation model of a battery.  
-![image](https://user-images.githubusercontent.com/13471441/41352609-9ff98308-6f22-11e8-91a0-b0f6c6f369b6.png)  
+![image](https://user-images.githubusercontent.com/13471441/41354403-98d122b6-6f27-11e8-97b8-d9bd88ef0dcc.png)  
+![image](https://user-images.githubusercontent.com/13471441/41354980-0a4052e0-6f29-11e8-91a3-7aef83a6642a.png)  
+The additional calculation in the table.  
+![image](https://user-images.githubusercontent.com/13471441/41354859-b9792396-6f28-11e8-8427-1dd03a37af30.png)  
+[adc battery voltage.zip](https://github.com/LDmicro/LDmicro/files/2098349/adc.battery.voltage.zip)  
+Any questions to LDmicro.GitHub@gmail.com
