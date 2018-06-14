@@ -23,6 +23,8 @@ Try to use LM385 from AN546.
 Reference voltage of LM385 is 1.2V +/-1%.  
 ![image](https://user-images.githubusercontent.com/13471441/41408501-93e409f8-6fdb-11e8-9226-d053f4e83703.png)  
 ![image](https://user-images.githubusercontent.com/13471441/41408535-aef4435c-6fdb-11e8-8ba5-38eff9ca6dfc.png)  
-![image](https://user-images.githubusercontent.com/13471441/41408566-cb45b040-6fdb-11e8-9ca9-61a5d0981845.png)  
+![image](https://user-images.githubusercontent.com/13471441/41408684-2c332efa-6fdc-11e8-811c-1bf95d2d65f6.png)  
+[adc battery voltage ext ref.zip](https://github.com/LDmicro/LDmicro/files/2102039/adc.battery.voltage.ext.ref.zip)  
+[Series Voltage References](http://www.analog.com/en/products/analog-functions/voltage-references/series-voltage-references.html)  
 
 Any questions to LDmicro.GitHub@gmail.com
