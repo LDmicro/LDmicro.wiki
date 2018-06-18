@@ -12,6 +12,9 @@ Avalable REFS value for ATmega8 is: 0,1,3.
 ![image](https://user-images.githubusercontent.com/13471441/41336996-9a9c52f4-6ef6-11e8-9993-71a056564d1b.png)  
 
 * **Microchip PIC**  
-TODO
+VCFGx - Voltage Reference bits have differed for PIC's, see the datasheets.  
+![image](https://user-images.githubusercontent.com/13471441/41523020-2d035c62-72e1-11e8-9543-7ab369ded7e2.png)  
+![image](https://user-images.githubusercontent.com/13471441/41523077-5638ad26-72e1-11e8-95ce-feba740c7d13.png)  
+You can select AVDD as Reference Voltage, VREF+ as the high-level limit of the Reference Voltage and VREF- as a low limit of the Reference Voltage.  
 
 Any questions to LDmicro.GitHub@gmail.com
