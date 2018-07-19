@@ -1,8 +1,15 @@
-![0004368_rotary-encoder](https://user-images.githubusercontent.com/13471441/42959267-d7234e9c-8b90-11e8-8625-510e7a52ff83.png)  
-![default](https://user-images.githubusercontent.com/13471441/42960297-0dc1c412-8b94-11e8-868e-5b12870d5d52.png)  
+![default](https://user-images.githubusercontent.com/13471441/42972403-faae3fb2-8bb7-11e8-9d65-5c6e4d428b4e.png)  
+Electrical schema  
+![default](https://user-images.githubusercontent.com/13471441/42973579-5124297a-8bbc-11e8-8f07-a0a4bb15a11c.png)  
+The ideal form of a quadrature signal  
 ![default](https://user-images.githubusercontent.com/13471441/42961860-be1dfb1a-8b98-11e8-814b-549b72b01d61.png)  
-![default](https://user-images.githubusercontent.com/13471441/42949820-5530e4b8-8b7b-11e8-8205-b3aaf5b986f3.png)  
-Slow rotation with the contact noice (bounce)  
-![images](https://user-images.githubusercontent.com/13471441/42962767-02a968ee-8b9b-11e8-8496-2058edfce6c2.png)   
+![default](https://user-images.githubusercontent.com/13471441/42972647-cb5ab74e-8bb8-11e8-8b18-acf432b19384.png)  
+Slow rotation with a contacts noise (bounce)  
+![default](https://user-images.githubusercontent.com/13471441/42973294-55c9fad2-8bbb-11e8-8cc8-bfdae20d08e5.png)  
+The value of the counter when there is contact noise   
 ![default](https://user-images.githubusercontent.com/13471441/42950020-caa505a8-8b7b-11e8-8bea-3c33b49ac3f2.png)  
-
+These screenshots are obtained using the [Logic analyzer](https://github.com/aster94/logic-analyzer) on [Processing](https://processing.org). 
+See [DIY Logic Analyzer](https://www.hackster.io/vincenzo-g/diy-logic-analyzer-f61ee5)  
+![la_capture-0](https://user-images.githubusercontent.com/13471441/42973968-16d8ba9a-8bbe-11e8-9110-bde45c0c3ebf.PNG)  
+The contact noise present  
+![la_capture-13](https://user-images.githubusercontent.com/13471441/42973967-16a7e690-8bbe-11e8-822d-d97a27069a7b.PNG)  
