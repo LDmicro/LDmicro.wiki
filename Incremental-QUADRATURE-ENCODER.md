@@ -9,7 +9,7 @@ Slow rotation with a contacts noise (bounce)
 The value of the counter when there is contact noise   
 ![default](https://user-images.githubusercontent.com/13471441/42950020-caa505a8-8b7b-11e8-8bea-3c33b49ac3f2.png)  
 These screenshots are obtained using the [Logic analyzer](https://github.com/aster94/logic-analyzer) on [Processing](https://processing.org). 
-See [DIY Logic Analyzer](https://www.hackster.io/vincenzo-g/diy-logic-analyzer-f61ee5)  
+See [DIY Logic Analyzer](https://www.hackster.io/vincenzo-g/diy-logic-analyzer-f61ee5). Thanks, Vincenzo G.  
 ![la_capture-0](https://user-images.githubusercontent.com/13471441/42973968-16d8ba9a-8bbe-11e8-9110-bde45c0c3ebf.PNG)  
 The contact noise present  
 ![la_capture-13](https://user-images.githubusercontent.com/13471441/42973967-16a7e690-8bbe-11e8-822d-d97a27069a7b.PNG)  
