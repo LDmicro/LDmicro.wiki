@@ -13,3 +13,8 @@ See [DIY Logic Analyzer](https://www.hackster.io/vincenzo-g/diy-logic-analyzer-f
 ![la_capture-0](https://user-images.githubusercontent.com/13471441/42973968-16d8ba9a-8bbe-11e8-9110-bde45c0c3ebf.PNG)  
 The contact noise present  
 ![la_capture-13](https://user-images.githubusercontent.com/13471441/42973967-16a7e690-8bbe-11e8-822d-d97a27069a7b.PNG)  
+
+See also:  
+[Rotary Encoder: H/W, S/W or No Debounce?](https://hifiduino.wordpress.com/2010/10/20/rotaryencoder-hw-sw-no-debounce)  
+[Bounce-Free Rotary Encoder](http://www.technoblogy.com/show?1YHJ)
+
