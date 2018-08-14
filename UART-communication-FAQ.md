@@ -22,5 +22,6 @@ PLC cycle time is bigger than the UART transmission time.
 **3)**  
 Both LD are also operable if the PLC cycle time is shorter than the UART transmission time.  
 PLC cycle time is 1ms, UART baud rate is 1200bps.  
+![image](https://user-images.githubusercontent.com/13471441/44095599-e8c9d4bc-9fe1-11e8-8d62-db90f8652833.png)  
 
 https://en.wikipedia.org/wiki/Polling_(computer_science)
