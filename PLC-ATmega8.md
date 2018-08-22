@@ -1,4 +1,4 @@
-Oparating voltage 24 V
+Oparating voltage 24 V  
 4 digital input 24 V  
 2 analog input 0-5 V  
 4 digital output 24 V  
