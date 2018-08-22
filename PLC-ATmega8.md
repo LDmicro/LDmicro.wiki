@@ -5,6 +5,11 @@ Oparating voltage 24 V
 2 digital output AC isolation  
 Connectors: Display, ISP, RS-232(RS-485)
 
+LDmicro compatible. 
+Can be programmed via ISP or serial post when bootloader used.   
+Arduino compatible(Select menu Tools->Board->Arduino NG or older  
+and Tools->Processor->ATmega8).  
+
 ![cimg2048](https://user-images.githubusercontent.com/13471441/44473598-47a2d300-a639-11e8-80d9-122192716f1a.JPG)  
 ![cimg2044](https://user-images.githubusercontent.com/13471441/44473599-47a2d300-a639-11e8-84bf-67f0d4ddb3bf.JPG)  
 ![cimg2045](https://user-images.githubusercontent.com/13471441/44473600-483b6980-a639-11e8-8acd-895141ec16fa.JPG)  
