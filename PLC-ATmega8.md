@@ -1,3 +1,4 @@
+Used for small automation: counters, timers, dividers, physical quantity controllers, sensors, communication.  
 Oparating voltage 24 V  
 4 digital input 24 V  
 2 analog input 0-5 V  
@@ -5,8 +6,8 @@ Oparating voltage 24 V
 2 digital output AC isolation  
 Connectors: Display, ISP, RS-232(RS-485)
 
-LDmicro compatible. 
-Can be programmed via ISP or serial post when bootloader used.   
+LDmicro compatible.  
+Can be programmed via ISP (AVRdude, etc.) or serial port when bootloader used.   
 Arduino compatible(Select menu Tools->Board->Arduino NG or older  
 and Tools->Processor->ATmega8).  
 
