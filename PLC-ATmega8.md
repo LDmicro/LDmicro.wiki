@@ -1,4 +1,4 @@
-Used for small automation: counters, timers, dividers, physical quantity controllers, sensors, communication.  
+Used for small automation: counters, timers, dividers, physical quantity controllers, sensors, communication, etc.  
 Oparating voltage 24 V  
 4 digital input 24 V  
 2 analog input 0-5 V  
