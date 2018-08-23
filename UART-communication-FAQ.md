@@ -14,7 +14,7 @@ PLC cycle time is bigger than the UART transmission time.
 The UART SEND operation sends a byte and immediately checks the UART busy flag when the transmission is performed, so the busy flag is true during the full PLC cycle. In the next PLC cycle the busy flag is true, and transmit is skipped.  
 
 **2)**  
-One UART transmission per a one PLC cycle.   
+One UART transmission per a one PLC cycle. Checks the ready flag instead of the busy flag.  
 PLC cycle time is 10ms, UART baud rate is 9600bps.  
 ![image](https://user-images.githubusercontent.com/13471441/44091510-590620fc-9fd6-11e8-8815-d11c49cdffb0.png)  
 PLC cycle time is bigger than the UART transmission time.  
@@ -25,5 +25,6 @@ The UART transmission time is short, so UART is ready to send a data every PLC c
 Both LD's examples(the 1) and 2) ) are also operable if the PLC cycle time is shorter than the UART transmission time.  
 PLC cycle time is 1ms, UART baud rate is 1200bps.  
 ![image](https://user-images.githubusercontent.com/13471441/44095599-e8c9d4bc-9fe1-11e8-8d62-db90f8652833.png)  
+
 
 https://en.wikipedia.org/wiki/Polling_(computer_science)
