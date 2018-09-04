@@ -23,7 +23,7 @@ The UART transmission time is short, so UART is ready to send a data every PLC c
 **3)** Both LD's examples(the 1) and 2) ) are also operable if the PLC cycle time is shorter than the UART transmission time.  
 PLC cycle time is 1ms, UART baud rate is 1200bps.  
 ![image](https://user-images.githubusercontent.com/13471441/44095599-e8c9d4bc-9fe1-11e8-8d62-db90f8652833.png)  
-UART data is transmitted by a continuous stream, however, we see the signals Yready and Yreceived every 8 PLC cycles.  
+UART data is transmitted by a continuous stream, however, we see the signals Yready and Yreceived every 8 PLC cycles. 
 The transmission takes 8 PLC cycles.  
 
-https://en.wikipedia.org/wiki/Polling_(computer_science)
+[part 2](https://github.com/LDmicro/LDmicro/wiki/UART-communication-FAQ-part-2)  
