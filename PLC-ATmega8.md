@@ -16,3 +16,5 @@ and Tools->Processor->ATmega8).
 ![cimg2045](https://user-images.githubusercontent.com/13471441/44473600-483b6980-a639-11e8-8acd-895141ec16fa.JPG)  
 
 ![division_5_0_main_2](https://user-images.githubusercontent.com/13471441/44473876-fe9f4e80-a639-11e8-8773-e3a22e41f0e4.PNG)  
+
+Any question to Ihor.Nehrutsa@gmail.com
