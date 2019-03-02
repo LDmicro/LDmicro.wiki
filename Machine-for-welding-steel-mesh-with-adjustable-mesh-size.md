@@ -57,3 +57,7 @@ G28  X0  ; Go back
 M02      ; End program  
 
 Any question to Ihor Nehrutsa LDmicro.GitHub@gmail.com  
+
+[Other projects](https://github.com/LDmicro/LDmicro/wiki/Some-work-projects)  
+
+
