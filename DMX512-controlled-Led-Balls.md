@@ -4,6 +4,6 @@
 [See the video on YouTube](https://www.youtube.com/watch?v=wiLdfhhgBAM)  
 
 
-Any question to Ihor Nehrutsa Ihor.Nehrutsa@gmail.com
+Any question to Ihor.Nehrutsa@gmail.com
 
 [Other projects](https://github.com/LDmicro/LDmicro/wiki/Some-work-projects)  
