@@ -2,4 +2,5 @@
 
 [DMX512 controlled Led Balls](https://github.com/LDmicro/LDmicro/wiki/DMX512-controlled-Led-Balls)  
 
-Ihor.Nehrutsa@gmail.com
+Any question to Ihor.Nehrutsa@gmail.com  
+
