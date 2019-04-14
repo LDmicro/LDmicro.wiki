@@ -37,4 +37,9 @@ Use once ClrBit(WPUx, BITx) to disable only one bit.
 For example: Disable only BIT7 and BIT0 of PORTB Pull up resistors.  
 ![image](https://user-images.githubusercontent.com/13471441/40916195-846106c4-6807-11e8-81da-95d7bd3e1339.png)  
 
+See also [Pull down resistors](https://github.com/LDmicro/LDmicro/wiki/Pull-down-resistors)  
+
+UPD: In LDmicro Release 5.3.0.4 added menu Settings->Set Pull-up input resistors.  
+
 Any questions to LDmicro.GitHub@gmail.com  
+
