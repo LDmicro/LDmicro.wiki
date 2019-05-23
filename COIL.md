@@ -9,5 +9,5 @@ When the input button is pressed, then output is inverted.
 ![image](https://user-images.githubusercontent.com/48811061/58259463-3c720480-7d7d-11e9-86b2-cb67271c75f8.png)  
 ![image](https://user-images.githubusercontent.com/48811061/58259511-5d3a5a00-7d7d-11e9-99f5-13f637bc4624.png)  
 
-To prevent the side effect, use an additional internal relay. All modification should be produced with the internal relay R1 and only one Y1 coil output will be on the ladder diagram.  
+To prevent the side effect, use an additional internal relay. All modification should be produced with the internal relay R1 and only one Y1 coil output will be on the ladder diagram. R1 has jitter, but Y1 is stable.  
 ![image](https://user-images.githubusercontent.com/48811061/58269603-97f9bd80-7d90-11e9-9fb3-ef0bb3eb0c14.png)  
