@@ -10,6 +10,7 @@ The PD0 input has a pull-up resistor, and the PD1 input is connected to a pull-d
 When buttons are unpressed.  
 ![image](https://user-images.githubusercontent.com/48811061/60420474-84900c80-9bf0-11e9-874e-933458630d30.png)  
 You must use an inverting contact element in LDmicro when a pull-up resistor is used to bring the signal to a normal(positive) logic.  
+![image](https://user-images.githubusercontent.com/48811061/60422809-77c1e780-9bf5-11e9-9a3e-b265b31c7164.png)  
 ![image](https://user-images.githubusercontent.com/48811061/60420986-945c2080-9bf1-11e9-9e3e-a3e92b057a58.png)  
 
 When buttons are pressed.
