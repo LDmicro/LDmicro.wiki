@@ -1,0 +1,5 @@
+Servicios
+TECNO CALUBERT, S.L.
+Servicios profesionales, asesoramiento, proyectos, información técnica, software y hardware. OFICINA TÉCNICA Y LABORATORIO propio a disposición de nuestros clientes. Proyectos de automatización y de Ingeniería. Certificación de maquinaria. Adaptación a normativa vigente. Sistemas de puertas y control de acceso. Auditoría energética. Proyectos llave en mano. I+D+I ELECTRONICA. ENERGÍA SOLAR (seguidores y marquesinas). AUTOCONSUMO
+
+Funcionamiento de la pagina de Internet e Intranet para la entrada de usuarios o  registrados en Tecno Calubert Sl.  Para ver o descargar archivos, manuales, sugerencias de los usuarios, esquemas, etc. EJEMPLO;  Código del producto GPGU105,5 lo copiamos en Login: también lo copiaremos en Contraseña:  Clicaremos en Entrar: NOTA:Si lo escribimos deberemos respetar los  acentos, signos.![Tecno Calubert S.L:](https://www.tecnocalubert.com/servicios.php)
