@@ -1,6 +1,6 @@
 ![default](https://user-images.githubusercontent.com/13471441/42972403-faae3fb2-8bb7-11e8-9d65-5c6e4d428b4e.png)  
 Electrical schema  
-![default](https://user-images.githubusercontent.com/13471441/42973579-5124297a-8bbc-11e8-8f07-a0a4bb15a11c.png)  
+![image](https://user-images.githubusercontent.com/48811061/69999530-8bd19280-1561-11ea-8832-7ab91bb75e3a.png)
 The ideal form of a quadrature signal  
 ![default](https://user-images.githubusercontent.com/13471441/42961860-be1dfb1a-8b98-11e8-814b-549b72b01d61.png)  
 Slow rotation with a contacts noise (bounce)  
