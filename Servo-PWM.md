@@ -47,3 +47,5 @@ To get a PWM frequency of 50 Hz, you must set the MCU crystal frequency less tha
 [servo pwm PIC16F887.zip](https://github.com/LDmicro/LDmicro/files/1652525/servo.pwm.PIC16F887.zip)  
 
 Any questions to LDmicro.GitHub@gmail.com  
+Best regards.  
+Ihor Nehrutsa.  
