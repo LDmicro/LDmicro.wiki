@@ -12,5 +12,10 @@ The Acceleration/Deceleration Factor is a multiplier for durations.
 ![image](https://user-images.githubusercontent.com/48811061/70932623-d7486e00-2042-11ea-8f5d-37f652f89408.png)  
 ![image](https://user-images.githubusercontent.com/48811061/70932641-de6f7c00-2042-11ea-835a-0f73872bf8ed.png)  
 
+The step of changing the signal duration of 1 and 0 during  Acceleration/Deceleration is equal to one.  
 ![image](https://user-images.githubusercontent.com/48811061/70933114-fe536f80-2043-11ea-9acf-b50969bfc17a.png)  
 ![image](https://user-images.githubusercontent.com/48811061/70933125-04495080-2044-11ea-8499-7af87aafc93e.png)  
+
+[PULSER.ZIP](https://github.com/LDmicro/LDmicro/files/3969695/PULSER.ZIP)  
+
+Any questions to LDmicro.GitHub@gmail.com  
