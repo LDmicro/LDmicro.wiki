@@ -16,6 +16,7 @@ The step of changing the signal duration of 1 and 0 during  Acceleration/Deceler
 ![image](https://user-images.githubusercontent.com/48811061/70933114-fe536f80-2043-11ea-9acf-b50969bfc17a.png)  
 ![image](https://user-images.githubusercontent.com/48811061/70933125-04495080-2044-11ea-8499-7af87aafc93e.png)  
 
-[PULSER.ZIP](https://github.com/LDmicro/LDmicro/files/3969695/PULSER.ZIP)  
+[PULSER_ATmega2560.ZIP](https://github.com/LDmicro/LDmicro/files/3969695/PULSER.ZIP)  
+[PULSER_PIC16F887.ZIP](https://github.com/LDmicro/LDmicro/files/3974818/PULSER_PIC16F887.ZIP)
 
 Any questions to LDmicro.GitHub@gmail.com  
