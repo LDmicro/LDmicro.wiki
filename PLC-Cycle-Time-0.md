@@ -26,6 +26,6 @@ You can experimentally determine the shortest cycle time.
 2) Set the YPlcCycleDuty checkbox in the menu->Settings->MCU Parameters.  
 3) Decrease the cycle time.  
 4) Measure(view on an oscilloscope) the frequency of YPlcCycleDuty.  
-5) Go to #3) if the PLC cycle time is stable like in the picture [See upper](https://user-images.githubusercontent.com/13471441/31814542-ad70f43e-b592-11e7-9608-015f12eeefae.png).  
+5) Go to #3) if the PLC cycle time is stable like in the picture [(see upper)](https://user-images.githubusercontent.com/13471441/31814542-ad70f43e-b592-11e7-9608-015f12eeefae.png).  
 
 Any questions to LDmicro.GitHub@gmail.com  
