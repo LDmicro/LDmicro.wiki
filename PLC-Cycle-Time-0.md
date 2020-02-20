@@ -20,4 +20,12 @@ PLC cycle time is 200 us and DELAY(200 us)
 ![plctime200us_delay200us.png](https://user-images.githubusercontent.com/13471441/31817253-e32b7a8c-b59b-11e7-8b1c-f5fff43ae174.png)  
 **Note:** You can measure the YPlcCycleDuty frequency to determine the overflow of the PLC cycle time. In normal operation, the frequency of YPlcCycleDuty should be stable ( F = 1 / PLC cycle time ).  
 
+The shortest cycle time depends on the complexity(number of rungs and elements) of your LD file.  
+You can experimentally determine the shortest cycle time.  
+1) Develope the full LD program.  
+2) Set the YPlcCycleDuty checkbox in the menu->Settings->MCU Parameters.  
+3) Decrease the cycle time.  
+4) Measure(view on an oscilloscope) the frequency of YPlcCycleDuty.  
+5) Go to #3) if the PLC cycle time is stable like in the picture [See upper](https://user-images.githubusercontent.com/13471441/31814542-ad70f43e-b592-11e7-9608-015f12eeefae.png).  
+
 Any questions to LDmicro.GitHub@gmail.com  
