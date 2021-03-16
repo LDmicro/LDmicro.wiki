@@ -12,3 +12,11 @@ Type 'C' to change type to commron cathode mode.
 ![image](https://user-images.githubusercontent.com/48811061/111370221-a2412600-86a0-11eb-97e2-a2c1bed8026f.png)  
 ![image](https://user-images.githubusercontent.com/48811061/111370151-8b023880-86a0-11eb-84e4-bbfb93332cc6.png)  
 [7seg_CA.zip](https://github.com/LDmicro/LDmicro/files/6151837/7seg_CA.zip)  
+
+You often need to change the connection order of the pins.  
+![image](https://user-images.githubusercontent.com/48811061/111373525-a8390600-86a4-11eb-80c2-829d6ddea9fd.png)
+Use BUS TRACER to change the bits(pins) order.  
+![image](https://user-images.githubusercontent.com/48811061/111373039-1e893880-86a4-11eb-970d-e4794a582baf.png)  
+![image](https://user-images.githubusercontent.com/48811061/111372227-0a910700-86a3-11eb-8277-f09bf2362f29.png)  
+![image](https://user-images.githubusercontent.com/48811061/111373843-11207e00-86a5-11eb-825a-c82a5f4f9f35.png)  
+[7seg_bus.zip](https://github.com/LDmicro/LDmicro/files/6151985/7seg_bus.zip)  
